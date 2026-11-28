@@ -1,6 +1,6 @@
 # LLM API Pricing & Context Tracker 💰📊
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--28T12%3A42%3A45Z-brightgreen?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--28T18%3A31%3A44Z-brightgreen?style=flat-square)
 ![Tracked Models](https://img.shields.io/badge/Tracked%20Models-4797-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
@@ -23,11 +23,11 @@
 | `openai/gpt-oss-20b` | openai | $0.03 | $0.13 | 131,072 | OpenRouter |
 | `openai/gpt-oss-120b:batch` | openai | $0.03 | $0.14 | 131,072 | OpenRouter |
 | `deepseek/deepseek-v4.1-flash-1017:batch` | deepseek | $0.04 | $0.15 | 1,048,576 | OpenRouter |
-| `qwen/qwen3.5-9b` | qwen | $0.07 | $0.11 | 262,144 | OpenRouter |
 | `deepseek/deepseek-v4-flash-0731:batch` | deepseek | $0.05 | $0.14 | 1,048,576 | OpenRouter |
 | `deepseek/deepseek-v4.1-flash:batch` | deepseek | $0.05 | $0.15 | 1,048,576 | OpenRouter |
 | `google/gemma-3-12b-it` | google | $0.05 | $0.15 | 131,072 | OpenRouter |
 | `mistralai/ministral-3b-2512` | mistralai | $0.10 | $0.10 | 131,072 | OpenRouter |
+| `qwen/qwen3.5-9b` | qwen | $0.09 | $0.12 | 262,144 | OpenRouter |
 | `openai/gpt-5-nano:batch` | openai | $0.03 | $0.20 | 400,000 | OpenRouter |
 | `google/gemma-3-27b-it` | google | $0.08 | $0.16 | 131,072 | OpenRouter |
 | `openai/gpt-4.1-nano:batch` | openai | $0.05 | $0.20 | 1,047,576 | OpenRouter |

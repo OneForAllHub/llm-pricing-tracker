@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T12:42:45Z",
+  "updated_at": "2026-11-28T18:31:44Z",
   "total_tracked": 4797,
   "models": [
     {
@@ -143,16 +143,6 @@
       "source": "OpenRouter"
     },
     {
-      "id": "qwen/qwen3.5-9b",
-      "name": "Qwen: Qwen3.5-9B",
-      "provider": "qwen",
-      "input_per_1m_usd": 0.075,
-      "output_per_1m_usd": 0.11,
-      "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "deepseek/deepseek-v4-flash-0731:batch",
       "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
       "provider": "deepseek",
@@ -189,6 +179,16 @@
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.1,
       "context_length": 131072,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "qwen/qwen3.5-9b",
+      "name": "Qwen: Qwen3.5-9B",
+      "provider": "qwen",
+      "input_per_1m_usd": 0.085,
+      "output_per_1m_usd": 0.125,
+      "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -9433,6 +9433,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "provider": "minimax",
+      "input_per_1m_usd": 0.075,
+      "output_per_1m_usd": 0.3,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "oci/google.gemini-2.5-flash-lite",
       "name": "oci/google.gemini-2.5-flash-lite",
       "provider": "oci",
@@ -11181,6 +11191,16 @@
       "context_length": 32768,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "tencent/hy3",
+      "name": "Tencent: Hy3",
+      "provider": "tencent",
+      "input_per_1m_usd": 0.0825,
+      "output_per_1m_usd": 0.33,
+      "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "bedrock_mantle/eu-west-2/openai.gpt-oss-safeguard-20b",
@@ -15043,16 +15063,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "tencent/hy3",
-      "name": "Tencent: Hy3",
-      "provider": "tencent",
-      "input_per_1m_usd": 0.132,
-      "output_per_1m_usd": 0.528,
-      "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "novita/deepseek/deepseek-v3.2",
       "name": "novita/deepseek/deepseek-v3.2",
       "provider": "novita",
@@ -15731,16 +15741,6 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "provider": "minimax",
-      "input_per_1m_usd": 0.15,
-      "output_per_1m_usd": 0.6,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "nebius/MiniMaxAI/MiniMax-M3.1-Flash",
@@ -29233,6 +29233,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "tencent/hy4-preview",
+      "name": "Tencent: Hy4 preview",
+      "provider": "tencent",
+      "input_per_1m_usd": 0.7506,
+      "output_per_1m_usd": 2.2509,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "dashscope/qwen3-vl-32b-thinking",
       "name": "dashscope/qwen3-vl-32b-thinking",
       "provider": "dashscope",
@@ -29261,16 +29271,6 @@
       "context_length": 131072,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "z-ai/glm-5.2",
-      "name": "Z.ai: GLM 5.2",
-      "provider": "z-ai",
-      "input_per_1m_usd": 0.62,
-      "output_per_1m_usd": 2.42,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "bedrock/ap-southeast-4/global.amazon.nova-2-lite-v1:0",
@@ -29921,16 +29921,6 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "tencent/hy4-preview",
-      "name": "Tencent: Hy4 preview",
-      "provider": "tencent",
-      "input_per_1m_usd": 0.834,
-      "output_per_1m_usd": 2.501,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "together_ai/tencent/Hy4",
@@ -36801,6 +36791,16 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "z-ai/glm-5.2",
+      "name": "Z.ai: GLM 5.2",
+      "provider": "z-ai",
+      "input_per_1m_usd": 0.007,
+      "output_per_1m_usd": 6.8,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "inferenceapis/deepseek-ai/DeepSeek-V4-Pro",
