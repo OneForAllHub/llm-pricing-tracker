@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T06:51:40Z",
+  "updated_at": "2026-11-28T12:42:45Z",
   "total_tracked": 4797,
   "models": [
     {
@@ -143,6 +143,16 @@
       "source": "OpenRouter"
     },
     {
+      "id": "qwen/qwen3.5-9b",
+      "name": "Qwen: Qwen3.5-9B",
+      "provider": "qwen",
+      "input_per_1m_usd": 0.075,
+      "output_per_1m_usd": 0.11,
+      "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "deepseek/deepseek-v4-flash-0731:batch",
       "name": "DeepSeek: DeepSeek V4 Flash 0731 (batch)",
       "provider": "deepseek",
@@ -179,16 +189,6 @@
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.1,
       "context_length": 131072,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "qwen/qwen3.5-9b",
-      "name": "Qwen: Qwen3.5-9B",
-      "provider": "qwen",
-      "input_per_1m_usd": 0.085,
-      "output_per_1m_usd": 0.125,
-      "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -303,22 +303,22 @@
       "source": "OpenRouter"
     },
     {
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.0456,
+      "output_per_1m_usd": 0.27,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "qwen/qwen3.5-flash-02-23",
       "name": "Qwen: Qwen3.5-Flash",
       "provider": "qwen",
       "input_per_1m_usd": 0.065,
       "output_per_1m_usd": 0.26,
       "context_length": 1000000,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.0456,
-      "output_per_1m_usd": 0.3,
-      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -1103,16 +1103,6 @@
       "source": "OpenRouter"
     },
     {
-      "id": "deepseek/deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.29927,
-      "output_per_1m_usd": 1.5358,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "openai/gpt-4.1-mini",
       "name": "OpenAI: GPT-4.1 Mini",
       "provider": "openai",
@@ -1243,6 +1233,16 @@
       "source": "OpenRouter"
     },
     {
+      "id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.89,
+      "output_per_1m_usd": 1.5069,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "mistralai/devstral-2512",
       "name": "Mistral: Devstral 2 2512",
       "provider": "mistralai",
@@ -1259,6 +1259,16 @@
       "input_per_1m_usd": 0.375,
       "output_per_1m_usd": 2.25,
       "context_length": 400000,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "deepseek/deepseek-r1-0528",
+      "name": "DeepSeek: R1 0528",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.5,
+      "output_per_1m_usd": 2.18,
+      "context_length": 163840,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -1329,16 +1339,6 @@
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 2.5,
       "context_length": 32768,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "deepseek/deepseek-r1-0528",
-      "name": "DeepSeek: R1 0528",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.571,
-      "output_per_1m_usd": 2.286,
-      "context_length": 163840,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -19953,16 +19953,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "reflection/beam-1.0-501b-a23b",
-      "name": "Reflection: Beam 1.0 501B A23B",
-      "provider": "reflection",
-      "input_per_1m_usd": 0.25,
-      "output_per_1m_usd": 1.0,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "azure_ai/Llama-4-Maverick-17B-128E-Instruct-FP8",
       "name": "azure_ai/Llama-4-Maverick-17B-128E-Instruct-FP8",
       "provider": "azure_ai",
@@ -20141,6 +20131,16 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "reflection/beam-1.0-501b-a23b",
+      "name": "Reflection: Beam 1.0 501B A23B",
+      "provider": "reflection",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.0,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "together_ai/thinkingmachines/Inkling-2-Small",
@@ -39053,16 +39053,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "~moonshotai/kimi-latest",
-      "name": "MoonshotAI: Kimi Latest",
-      "provider": "~moonshotai",
-      "input_per_1m_usd": 0.1824,
-      "output_per_1m_usd": 10.6722,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "bedrock/eu-central-1/anthropic.claude-instant-v1",
       "name": "bedrock/eu-central-1/anthropic.claude-instant-v1",
       "provider": "bedrock",
@@ -40451,6 +40441,16 @@
       "context_length": 0,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "~moonshotai/kimi-latest",
+      "name": "MoonshotAI: Kimi Latest",
+      "provider": "~moonshotai",
+      "input_per_1m_usd": 0.1453,
+      "output_per_1m_usd": 12.2894,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "cohere/command-a",
