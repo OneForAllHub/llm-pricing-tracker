@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:31:44Z",
+  "updated_at": "2026-11-29T00:35:48Z",
   "total_tracked": 4797,
   "models": [
     {
@@ -113,16 +113,6 @@
       "source": "OpenRouter"
     },
     {
-      "id": "openai/gpt-oss-20b",
-      "name": "OpenAI: gpt-oss-20b",
-      "provider": "openai",
-      "input_per_1m_usd": 0.03,
-      "output_per_1m_usd": 0.13,
-      "context_length": 131072,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "openai/gpt-oss-120b:batch",
       "name": "OpenAI: gpt-oss-120b (batch)",
       "provider": "openai",
@@ -139,6 +129,16 @@
       "input_per_1m_usd": 0.035,
       "output_per_1m_usd": 0.149,
       "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "qwen/qwen3.5-9b",
+      "name": "Qwen: Qwen3.5-9B",
+      "provider": "qwen",
+      "input_per_1m_usd": 0.077,
+      "output_per_1m_usd": 0.113,
+      "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -179,16 +179,6 @@
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.1,
       "context_length": 131072,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "qwen/qwen3.5-9b",
-      "name": "Qwen: Qwen3.5-9B",
-      "provider": "qwen",
-      "input_per_1m_usd": 0.085,
-      "output_per_1m_usd": 0.125,
-      "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -369,6 +359,16 @@
       "input_per_1m_usd": 0.075,
       "output_per_1m_usd": 0.3,
       "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "name": "OpenAI: gpt-oss-20b",
+      "provider": "openai",
+      "input_per_1m_usd": 0.075,
+      "output_per_1m_usd": 0.3,
+      "context_length": 131072,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -6733,16 +6733,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "nvidia/nemotron-3.5-lightning",
-      "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "provider": "nvidia",
-      "input_per_1m_usd": 0.05,
-      "output_per_1m_usd": 0.2,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "dashscope/qwen-turbo-2024-11-01",
       "name": "dashscope/qwen-turbo-2024-11-01",
       "provider": "dashscope",
@@ -7051,6 +7041,16 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning",
+      "name": "NVIDIA: Nemotron 3.5 Lightning",
+      "provider": "nvidia",
+      "input_per_1m_usd": 0.07,
+      "output_per_1m_usd": 0.2,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "openrouter/deepseek/deepseek-v4-flash",
@@ -11193,16 +11193,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "tencent/hy3",
-      "name": "Tencent: Hy3",
-      "provider": "tencent",
-      "input_per_1m_usd": 0.0825,
-      "output_per_1m_usd": 0.33,
-      "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "bedrock_mantle/eu-west-2/openai.gpt-oss-safeguard-20b",
       "name": "bedrock_mantle/eu-west-2/openai.gpt-oss-safeguard-20b",
       "provider": "bedrock_mantle",
@@ -15061,6 +15051,16 @@
       "context_length": 922000,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "tencent/hy3",
+      "name": "Tencent: Hy3",
+      "provider": "tencent",
+      "input_per_1m_usd": 0.132,
+      "output_per_1m_usd": 0.528,
+      "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "novita/deepseek/deepseek-v3.2",
@@ -27533,6 +27533,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "NVIDIA: Nemotron 3 Ultra",
+      "provider": "nvidia",
+      "input_per_1m_usd": 0.5,
+      "output_per_1m_usd": 2.15,
+      "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "wandb/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
       "name": "wandb/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
       "provider": "wandb",
@@ -27711,16 +27721,6 @@
       "context_length": 262144,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "name": "NVIDIA: Nemotron 3 Ultra",
-      "provider": "nvidia",
-      "input_per_1m_usd": 0.5,
-      "output_per_1m_usd": 2.2,
-      "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "kyma/sonar",
@@ -29233,16 +29233,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "tencent/hy4-preview",
-      "name": "Tencent: Hy4 preview",
-      "provider": "tencent",
-      "input_per_1m_usd": 0.7506,
-      "output_per_1m_usd": 2.2509,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "dashscope/qwen3-vl-32b-thinking",
       "name": "dashscope/qwen3-vl-32b-thinking",
       "provider": "dashscope",
@@ -29921,6 +29911,16 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "tencent/hy4-preview",
+      "name": "Tencent: Hy4 preview",
+      "provider": "tencent",
+      "input_per_1m_usd": 0.834,
+      "output_per_1m_usd": 2.501,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "together_ai/tencent/Hy4",
@@ -37883,16 +37883,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "moonshotai/kimi-k3.1-pro",
-      "name": "MoonshotAI: Kimi K3.1 Pro",
-      "provider": "moonshotai",
-      "input_per_1m_usd": 0.2403,
-      "output_per_1m_usd": 8.4023,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "baseten/zai-org/GLM-5.2-Fast",
       "name": "baseten/zai-org/GLM-5.2-Fast",
       "provider": "baseten",
@@ -38341,6 +38331,16 @@
       "context_length": 4096,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "provider": "moonshotai",
+      "input_per_1m_usd": 0.253,
+      "output_per_1m_usd": 8.8,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "azure_ai/FW-GLM-5.2-Fast",
