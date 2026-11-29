@@ -12,11 +12,11 @@ mistralai/ministral-8b-2512:batch,Mistral: Ministral 3 8B 2512 (batch),mistralai
 qwen/qwen3.7-flash,Qwen: Qwen3.7 Flash,qwen,0.03,0.13,1000000,paid,OpenRouter
 openai/gpt-oss-120b:batch,OpenAI: gpt-oss-120b (batch),openai,0.0296,0.136,131072,paid,OpenRouter
 deepseek/deepseek-v4.1-flash-1017:batch,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),deepseek,0.035,0.149,1048576,paid,OpenRouter
-qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,qwen,0.077,0.113,262144,paid,OpenRouter
 deepseek/deepseek-v4-flash-0731:batch,DeepSeek: DeepSeek V4 Flash 0731 (batch),deepseek,0.048,0.144,1048576,paid,OpenRouter
 deepseek/deepseek-v4.1-flash:batch,DeepSeek: DeepSeek V4.1 Flash (batch),deepseek,0.05,0.15,1048576,paid,OpenRouter
 google/gemma-3-12b-it,Google: Gemma 3 12B,google,0.05,0.15,131072,paid,OpenRouter
 mistralai/ministral-3b-2512,Mistral: Ministral 3 3B 2512,mistralai,0.1,0.1,131072,paid,OpenRouter
+qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,qwen,0.085,0.125,262144,paid,OpenRouter
 openai/gpt-5-nano:batch,OpenAI: GPT-5 Nano (batch),openai,0.025,0.2,400000,paid,OpenRouter
 google/gemma-3-27b-it,Google: Gemma 3 27B,google,0.08,0.16,131072,paid,OpenRouter
 openai/gpt-4.1-nano:batch,OpenAI: GPT-4.1 Nano (batch),openai,0.05,0.2,1047576,paid,OpenRouter
@@ -672,6 +672,7 @@ bedrock_mantle/eu-south-1/mistral.ministral-3-3b-instruct,bedrock_mantle/eu-sout
 bedrock_mantle/eu-west-1/mistral.ministral-3-3b-instruct,bedrock_mantle/eu-west-1/mistral.ministral-3-3b-instruct,bedrock_mantle,0.12,0.12,128000,paid,LiteLLM
 bedrock_mantle/sa-east-1/mistral.ministral-3-3b-instruct,bedrock_mantle/sa-east-1/mistral.ministral-3-3b-instruct,bedrock_mantle,0.12,0.12,128000,paid,LiteLLM
 bedrock/eu-west-2/amazon.nova-micro-v1:0,bedrock/eu-west-2/amazon.nova-micro-v1:0,bedrock_converse,0.049,0.196,128000,paid,LiteLLM
+nvidia/nemotron-3.5-lightning,NVIDIA: Nemotron 3.5 Lightning,nvidia,0.05,0.2,1048576,paid,OpenRouter
 dashscope/qwen-turbo-2024-11-01,dashscope/qwen-turbo-2024-11-01,dashscope,0.05,0.2,1000000,paid,LiteLLM
 dashscope/qwen-turbo-2025-04-28,dashscope/qwen-turbo-2025-04-28,dashscope,0.05,0.2,1000000,paid,LiteLLM
 dashscope/qwen-turbo-latest,dashscope/qwen-turbo-latest,dashscope,0.05,0.2,1000000,paid,LiteLLM
@@ -703,7 +704,6 @@ nebius/Qwen/Qwen2.5-32B-Instruct,nebius/Qwen/Qwen2.5-32B-Instruct,nebius,0.06,0.
 ovhcloud/Mistral-Nemo-Instruct-2407,ovhcloud/Mistral-Nemo-Instruct-2407,ovhcloud,0.13,0.13,118000,paid,LiteLLM
 nscale/Qwen/Qwen2.5-Coder-32B-Instruct,nscale/Qwen/Qwen2.5-Coder-32B-Instruct,nscale,0.06,0.2,0,paid,LiteLLM
 deepinfra/deepseek-ai/DeepSeek-V4-Flash,deepinfra/deepseek-ai/DeepSeek-V4-Flash,deepinfra,0.09,0.18,1048576,paid,LiteLLM
-nvidia/nemotron-3.5-lightning,NVIDIA: Nemotron 3.5 Lightning,nvidia,0.07,0.2,1048576,paid,OpenRouter
 openrouter/deepseek/deepseek-v4-flash,openrouter/deepseek/deepseek-v4-flash,openrouter,0.09,0.18,1048576,paid,LiteLLM
 sail/deepseek-ai/DeepSeek-V4-Flash-0731,sail/deepseek-ai/DeepSeek-V4-Flash-0731,sail,0.09,0.18,1048576,paid,LiteLLM
 wandb/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B,wandb/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B,wandb,0.07,0.2,262000,paid,LiteLLM
@@ -942,7 +942,6 @@ ovhcloud/Mistral-Small-3.2-24B-Instruct-2506,ovhcloud/Mistral-Small-3.2-24B-Inst
 databricks/databricks-gpt-oss-20b,databricks/databricks-gpt-oss-20b,databricks,0.07,0.30002,131072,paid,LiteLLM
 sarvam/sarvam-105b,sarvam/sarvam-105b,sarvam,0.106383,0.265957,128000,paid,LiteLLM
 sarvam/sarvam-105b-conversations,sarvam/sarvam-105b-conversations,sarvam,0.106383,0.265957,32000,paid,LiteLLM
-minimax/minimax-m3.1-flash,MiniMax: MiniMax M3.1 Flash,minimax,0.075,0.3,1048576,paid,OpenRouter
 oci/google.gemini-2.5-flash-lite,oci/google.gemini-2.5-flash-lite,oci,0.075,0.3,1048576,paid,LiteLLM
 bedrock/il-central-1/amazon.nova-lite-v1:0,bedrock/il-central-1/amazon.nova-lite-v1:0,bedrock_converse,0.075,0.3,300000,paid,LiteLLM
 bedrock/il-central-1/apac.amazon.nova-lite-v1:0,bedrock/il-central-1/apac.amazon.nova-lite-v1:0,bedrock_converse,0.075,0.3,300000,paid,LiteLLM
@@ -1573,6 +1572,7 @@ fireworks_ai/accounts/fireworks/models/minimax-m3p1-flash,fireworks_ai/accounts/
 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex,fireworks_ai,0.15,0.6,1048576,paid,LiteLLM
 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot,fireworks_ai,0.15,0.6,1048576,paid,LiteLLM
 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-spot,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-spot,fireworks_ai,0.15,0.6,1048576,paid,LiteLLM
+minimax/minimax-m3.1-flash,MiniMax: MiniMax M3.1 Flash,minimax,0.15,0.6,1048576,paid,OpenRouter
 nebius/MiniMaxAI/MiniMax-M3.1-Flash,nebius/MiniMaxAI/MiniMax-M3.1-Flash,nebius,0.15,0.6,1048576,paid,LiteLLM
 oci/google.gemini-2.5-flash,oci/google.gemini-2.5-flash,oci,0.15,0.6,1048576,paid,LiteLLM
 together_ai/MiniMaxAI/MiniMax-M3.1-Flash,together_ai/MiniMaxAI/MiniMax-M3.1-Flash,together_ai,0.15,0.6,1048576,paid,LiteLLM
@@ -2841,7 +2841,6 @@ streamlake/deepseek-r1,streamlake/deepseek-r1,streamlake,0.571,2.286,98304,paid,
 gmi/moonshotai/Kimi-K2-Instruct-0905,gmi/moonshotai/Kimi-K2-Instruct-0905,gmi,0.57,2.29,262144,paid,LiteLLM
 gmi/deepseek-ai/DeepSeek-R1-0528,gmi/deepseek-ai/DeepSeek-R1-0528,gmi,0.57,2.29,131072,paid,LiteLLM
 deepinfra/Qwen/Qwen3.5-27B,deepinfra/Qwen/Qwen3.5-27B,deepinfra,0.26,2.6,262144,paid,LiteLLM
-moonshotai/kimi-k2,MoonshotAI: Kimi K2 0711,moonshotai,0.57,2.3,131072,paid,OpenRouter
 novita/moonshotai/kimi-k2-instruct,novita/moonshotai/kimi-k2-instruct,novita,0.57,2.3,131072,paid,LiteLLM
 bedrock/ap-northeast-1/mistral.devstral-2-123b,bedrock/ap-northeast-1/mistral.devstral-2-123b,bedrock_converse,0.48,2.4,256000,paid,LiteLLM
 bedrock/ap-south-1/mistral.devstral-2-123b,bedrock/ap-south-1/mistral.devstral-2-123b,bedrock_converse,0.48,2.4,256000,paid,LiteLLM
