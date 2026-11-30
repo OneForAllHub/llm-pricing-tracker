@@ -1,7 +1,7 @@
 # LLM API Pricing & Context Tracker 💰📊
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--30T07%3A06%3A42Z-brightgreen?style=flat-square)
-![Tracked Models](https://img.shields.io/badge/Tracked%20Models-4795-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--30T12%3A53%3A09Z-brightgreen?style=flat-square)
+![Tracked Models](https://img.shields.io/badge/Tracked%20Models-4794-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Daily auto-updated comparison of LLM API token prices (Input / Output USD per 1M tokens) and context windows.**
@@ -22,11 +22,11 @@
 | `qwen/qwen3.7-flash` | qwen | $0.03 | $0.13 | 1,000,000 | OpenRouter |
 | `openai/gpt-oss-120b:batch` | openai | $0.03 | $0.14 | 131,072 | OpenRouter |
 | `deepseek/deepseek-v4.1-flash-1017:batch` | deepseek | $0.04 | $0.15 | 1,048,576 | OpenRouter |
+| `qwen/qwen3.5-9b` | qwen | $0.08 | $0.11 | 262,144 | OpenRouter |
 | `deepseek/deepseek-v4-flash-0731:batch` | deepseek | $0.05 | $0.14 | 1,048,576 | OpenRouter |
 | `deepseek/deepseek-v4.1-flash:batch` | deepseek | $0.05 | $0.15 | 1,048,576 | OpenRouter |
 | `google/gemma-3-12b-it` | google | $0.05 | $0.15 | 131,072 | OpenRouter |
 | `mistralai/ministral-3b-2512` | mistralai | $0.10 | $0.10 | 131,072 | OpenRouter |
-| `qwen/qwen3.5-9b` | qwen | $0.09 | $0.12 | 262,144 | OpenRouter |
 | `openai/gpt-5-nano:batch` | openai | $0.03 | $0.20 | 400,000 | OpenRouter |
 | `google/gemma-3-27b-it` | google | $0.08 | $0.16 | 131,072 | OpenRouter |
 | `openai/gpt-4.1-nano:batch` | openai | $0.05 | $0.20 | 1,047,576 | OpenRouter |
@@ -82,12 +82,12 @@
 | `scaledown/decisions` | scaledown | $0.05 | $0.00 | 0 | LiteLLM |
 | `mistralai/mistral-nemo` | mistralai | $0.03 | $0.03 | 131,072 | OpenRouter |
 | `deepinfra/mistralai/Mistral-Nemo-Instruct-2407` | deepinfra | $0.03 | $0.03 | 131,072 | LiteLLM |
-| `inclusionai/ling-3.0-tiny` | inclusionai | $0.01 | $0.04 | 262,144 | OpenRouter |
 | `deepinfra/meta-llama/Meta-Llama-3.1-8B-Instruct-T…` | deepinfra | $0.02 | $0.04 | 131,072 | LiteLLM |
 | `novita/qwen/qwen3-4b-fp8` | novita | $0.03 | $0.03 | 128,000 | LiteLLM |
 | `novita/deepseek/deepseek-ocr` | novita | $0.03 | $0.03 | 8,192 | LiteLLM |
 | `novita/deepseek/deepseek-ocr-2` | novita | $0.03 | $0.03 | 8,192 | LiteLLM |
 | `groq/meta-llama/llama-prompt-guard-2-22m` | groq | $0.03 | $0.03 | 512 | LiteLLM |
+| `nscale/meta-llama/Llama-3.1-8B-Instruct` | nscale | $0.03 | $0.03 | 0 | LiteLLM |
 
 ## Dedicated Topic & SEO Pages
 
