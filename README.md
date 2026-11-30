@@ -1,7 +1,7 @@
 # LLM API Pricing & Context Tracker 💰📊
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--30T00%3A40%3A33Z-brightgreen?style=flat-square)
-![Tracked Models](https://img.shields.io/badge/Tracked%20Models-4796-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--30T07%3A06%3A42Z-brightgreen?style=flat-square)
+![Tracked Models](https://img.shields.io/badge/Tracked%20Models-4795-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Daily auto-updated comparison of LLM API token prices (Input / Output USD per 1M tokens) and context windows.**
@@ -32,7 +32,6 @@
 | `openai/gpt-4.1-nano:batch` | openai | $0.05 | $0.20 | 1,047,576 | OpenRouter |
 | `deepseek/deepseek-v4-flash` | deepseek | $0.09 | $0.18 | 1,048,576 | OpenRouter |
 | `mistralai/mistral-small-3.2-24b-instruct` | mistralai | $0.07 | $0.20 | 256,000 | OpenRouter |
-| `google/gemma-4-26b-a4b-it` | google | $0.07 | $0.23 | 262,144 | OpenRouter |
 | `openai/gpt-6-luna-pro:batch` | openai | $0.05 | $0.25 | 1,050,000 | OpenRouter |
 | `openai/gpt-6-luna:batch` | openai | $0.05 | $0.25 | 1,050,000 | OpenRouter |
 | `anthropic/claude-haiku-5.5:batch` | anthropic | $0.05 | $0.25 | 1,000,000 | OpenRouter |
@@ -49,6 +48,7 @@
 | `openai/gpt-oss-safeguard-20b` | openai | $0.07 | $0.30 | 131,072 | OpenRouter |
 | `openai/gpt-4o-mini:batch` | openai | $0.07 | $0.30 | 128,000 | OpenRouter |
 | `meta-llama/llama-3.2-3b-instruct` | meta-llama | $0.05 | $0.33 | 131,072 | OpenRouter |
+| `google/gemma-4-26b-a4b-it` | google | $0.09 | $0.30 | 262,144 | OpenRouter |
 | `meta-llama/llama-4-scout` | meta-llama | $0.10 | $0.30 | 1,310,720 | OpenRouter |
 | `mistralai/ministral-14b-2512` | mistralai | $0.20 | $0.20 | 262,144 | OpenRouter |
 | `qwen/qwen3-30b-a3b-instruct-2507` | qwen | $0.10 | $0.30 | 262,144 | OpenRouter |
