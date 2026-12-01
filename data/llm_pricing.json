@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T08:02:32Z",
-  "total_tracked": 4800,
+  "updated_at": "2026-12-01T13:47:35Z",
+  "total_tracked": 4796,
   "models": [
     {
       "id": "google/lyria-3-clip-preview",
@@ -176,8 +176,8 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "provider": "qwen",
-      "input_per_1m_usd": 0.082,
-      "output_per_1m_usd": 0.12,
+      "input_per_1m_usd": 0.083,
+      "output_per_1m_usd": 0.122,
       "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
@@ -1236,8 +1236,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "provider": "deepseek",
-      "input_per_1m_usd": 0.888188,
-      "output_per_1m_usd": 1.5082,
+      "input_per_1m_usd": 0.85697,
+      "output_per_1m_usd": 1.5228,
       "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
@@ -1299,16 +1299,6 @@
       "input_per_1m_usd": 0.55,
       "output_per_1m_usd": 2.2,
       "context_length": 200000,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "google/gemini-2.5-flash",
-      "name": "Google: Gemini 2.5 Flash",
-      "provider": "google",
-      "input_per_1m_usd": 0.3,
-      "output_per_1m_usd": 2.5,
-      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -1533,16 +1523,6 @@
       "source": "OpenRouter"
     },
     {
-      "id": "openai/gpt-5-image-mini",
-      "name": "OpenAI: GPT-5 Image Mini",
-      "provider": "openai",
-      "input_per_1m_usd": 2.5,
-      "output_per_1m_usd": 2.0,
-      "context_length": 400000,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "mistralai/mistral-medium-3-5:batch",
       "name": "Mistral: Mistral Medium 3.5 (batch)",
       "provider": "mistralai",
@@ -1729,26 +1709,6 @@
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 5.0,
       "context_length": 1050000,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "google/gemini-4-argon:batch",
-      "name": "Google: Gemini 4 Argon (batch)",
-      "provider": "google",
-      "input_per_1m_usd": 1.0,
-      "output_per_1m_usd": 5.0,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "google/gemini-4-carbon:batch",
-      "name": "Google: Gemini 4 Carbon (batch)",
-      "provider": "google",
-      "input_per_1m_usd": 1.0,
-      "output_per_1m_usd": 5.0,
-      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -2063,16 +2023,6 @@
       "source": "OpenRouter"
     },
     {
-      "id": "google/gemini-2.5-pro",
-      "name": "Google: Gemini 2.5 Pro",
-      "provider": "google",
-      "input_per_1m_usd": 1.25,
-      "output_per_1m_usd": 10.0,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "google/gemini-2.5-pro-preview",
       "name": "Google: Gemini 2.5 Pro Preview 06-05",
       "provider": "google",
@@ -2203,8 +2153,8 @@
       "source": "OpenRouter"
     },
     {
-      "id": "google/gemini-4-argon",
-      "name": "Google: Gemini 4 Argon",
+      "id": "google/gemini-4-argon:batch",
+      "name": "Google: Gemini 4 Argon (batch)",
       "provider": "google",
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
@@ -2213,8 +2163,8 @@
       "source": "OpenRouter"
     },
     {
-      "id": "google/gemini-4-carbon",
-      "name": "Google: Gemini 4 Carbon",
+      "id": "google/gemini-4-carbon:batch",
+      "name": "Google: Gemini 4 Carbon (batch)",
       "provider": "google",
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
@@ -2579,6 +2529,26 @@
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 20.0,
       "context_length": 1050000,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "google/gemini-4-argon",
+      "name": "Google: Gemini 4 Argon",
+      "provider": "google",
+      "input_per_1m_usd": 4.0,
+      "output_per_1m_usd": 20.0,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "google/gemini-4-carbon",
+      "name": "Google: Gemini 4 Carbon",
+      "provider": "google",
+      "input_per_1m_usd": 4.0,
+      "output_per_1m_usd": 20.0,
+      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -5343,6 +5313,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "~deepseek/deepseek-v4-flash-latest",
+      "name": "DeepSeek: DeepSeek V4 Flash Latest",
+      "provider": "~deepseek",
+      "input_per_1m_usd": 0.04532,
+      "output_per_1m_usd": 0.13596,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "clf_ai_gateway/glm-4.7-flash",
       "name": "clf_ai_gateway/glm-4.7-flash",
       "provider": "clf_ai_gateway",
@@ -8081,16 +8061,6 @@
       "context_length": 300000,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "~deepseek/deepseek-v4-flash-latest",
-      "name": "DeepSeek: DeepSeek V4 Flash Latest",
-      "provider": "~deepseek",
-      "input_per_1m_usd": 0.0456,
-      "output_per_1m_usd": 0.27,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "empiriolabs/qwen3-5-flash:variant1",
@@ -23183,16 +23153,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "sao10k/l3.1-euryale-70b",
-      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "provider": "sao10k",
-      "input_per_1m_usd": 0.85,
-      "output_per_1m_usd": 0.85,
-      "context_length": 131072,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "novita/deepseek/deepseek-v3-turbo",
       "name": "novita/deepseek/deepseek-v3-turbo",
       "provider": "novita",
@@ -32903,6 +32863,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "~deepseek/deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "provider": "~deepseek",
+      "input_per_1m_usd": 0.0999,
+      "output_per_1m_usd": 4.4,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "databricks/databricks-gemini-3-6-flash",
       "name": "databricks/databricks-gemini-3-6-flash",
       "provider": "databricks",
@@ -34231,16 +34201,6 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "~deepseek/deepseek-pro-latest",
-      "name": "DeepSeek: DeepSeek Pro Latest",
-      "provider": "~deepseek",
-      "input_per_1m_usd": 0.0999,
-      "output_per_1m_usd": 5.0,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "bigmodel/glm-5.3",
@@ -39753,26 +39713,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "~google/gemini-carbon-latest",
-      "name": "Google: Gemini Carbon Latest",
-      "provider": "~google",
-      "input_per_1m_usd": 2.0,
-      "output_per_1m_usd": 10.0,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "~google/gemini-pro-latest",
-      "name": "Google: Gemini Pro Latest",
-      "provider": "~google",
-      "input_per_1m_usd": 2.0,
-      "output_per_1m_usd": 10.0,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "aihubmix/claude-sonnet-5",
       "name": "aihubmix/claude-sonnet-5",
       "provider": "aihubmix",
@@ -44083,6 +44023,26 @@
       "source": "LiteLLM"
     },
     {
+      "id": "~google/gemini-carbon-latest",
+      "name": "Google: Gemini Carbon Latest",
+      "provider": "~google",
+      "input_per_1m_usd": 4.0,
+      "output_per_1m_usd": 20.0,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "~google/gemini-pro-latest",
+      "name": "Google: Gemini Pro Latest",
+      "provider": "~google",
+      "input_per_1m_usd": 4.0,
+      "output_per_1m_usd": 20.0,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "anthropic.claude-opus-5-5",
       "name": "anthropic.claude-opus-5-5",
       "provider": "bedrock_converse",
@@ -44223,16 +44183,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "daybreak-blue-latest",
-      "name": "daybreak-blue-latest",
-      "provider": "openai",
-      "input_per_1m_usd": 4.0,
-      "output_per_1m_usd": 20.0,
-      "context_length": 922000,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
       "id": "global.openai.gpt-5.6-sol",
       "name": "global.openai.gpt-5.6-sol",
       "provider": "bedrock_converse",
@@ -44246,26 +44196,6 @@
       "id": "global.openai.gpt-daybreak-blue-5.6-sol",
       "name": "global.openai.gpt-daybreak-blue-5.6-sol",
       "provider": "bedrock_converse",
-      "input_per_1m_usd": 4.0,
-      "output_per_1m_usd": 20.0,
-      "context_length": 922000,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "gpt-5.6",
-      "name": "gpt-5.6",
-      "provider": "openai",
-      "input_per_1m_usd": 4.0,
-      "output_per_1m_usd": 20.0,
-      "context_length": 922000,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "gpt-5.6-sol",
-      "name": "gpt-5.6-sol",
-      "provider": "openai",
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 20.0,
       "context_length": 922000,
@@ -46003,9 +45933,39 @@
       "source": "LiteLLM"
     },
     {
+      "id": "daybreak-blue-latest",
+      "name": "daybreak-blue-latest",
+      "provider": "openai",
+      "input_per_1m_usd": 5.0,
+      "output_per_1m_usd": 30.0,
+      "context_length": 922000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "global.openai.gpt-5.5",
       "name": "global.openai.gpt-5.5",
       "provider": "bedrock_converse",
+      "input_per_1m_usd": 5.0,
+      "output_per_1m_usd": 30.0,
+      "context_length": 922000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "gpt-5.6",
+      "name": "gpt-5.6",
+      "provider": "openai",
+      "input_per_1m_usd": 5.0,
+      "output_per_1m_usd": 30.0,
+      "context_length": 922000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "gpt-5.6-sol",
+      "name": "gpt-5.6-sol",
+      "provider": "openai",
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 30.0,
       "context_length": 922000,
