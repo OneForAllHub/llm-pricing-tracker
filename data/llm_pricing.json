@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T19:41:03Z",
-  "total_tracked": 4801,
+  "updated_at": "2026-12-02T01:28:36Z",
+  "total_tracked": 4809,
   "models": [
     {
       "id": "google/lyria-3-clip-preview",
@@ -183,6 +183,16 @@
       "source": "OpenRouter"
     },
     {
+      "id": "openai/gpt-oss-120b",
+      "name": "OpenAI: gpt-oss-120b",
+      "provider": "openai",
+      "input_per_1m_usd": 0.03,
+      "output_per_1m_usd": 0.187,
+      "context_length": 131072,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "provider": "deepseek",
@@ -213,22 +223,22 @@
       "source": "OpenRouter"
     },
     {
-      "id": "deepseek/deepseek-v4-flash",
-      "name": "DeepSeek: DeepSeek V4 Flash 0423",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.09,
-      "output_per_1m_usd": 0.18,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "mistralai/mistral-small-3.2-24b-instruct",
       "name": "Mistral: Mistral Small 3.2 24B",
       "provider": "mistralai",
       "input_per_1m_usd": 0.075,
       "output_per_1m_usd": 0.2,
       "context_length": 256000,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash",
+      "name": "DeepSeek: DeepSeek V4 Flash 0423",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.12,
+      "output_per_1m_usd": 0.17,
+      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -269,16 +279,6 @@
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.15,
       "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "openai/gpt-oss-120b",
-      "name": "OpenAI: gpt-oss-120b",
-      "provider": "openai",
-      "input_per_1m_usd": 0.05,
-      "output_per_1m_usd": 0.25,
-      "context_length": 131072,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -1213,6 +1213,26 @@
       "source": "OpenRouter"
     },
     {
+      "id": "qwen/qwen3.6-27b",
+      "name": "Qwen: Qwen3.6 27B",
+      "provider": "qwen",
+      "input_per_1m_usd": 0.25,
+      "output_per_1m_usd": 2.0,
+      "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.75386,
+      "output_per_1m_usd": 1.5099,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "qwen/qwen3.6-plus",
       "name": "Qwen: Qwen3.6 Plus",
       "provider": "qwen",
@@ -1229,16 +1249,6 @@
       "input_per_1m_usd": 0.26,
       "output_per_1m_usd": 2.08,
       "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.82655,
-      "output_per_1m_usd": 1.551,
-      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -1429,16 +1439,6 @@
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 3.0,
       "context_length": 65536,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "qwen/qwen3.6-27b",
-      "name": "Qwen: Qwen3.6 27B",
-      "provider": "qwen",
-      "input_per_1m_usd": 0.32,
-      "output_per_1m_usd": 3.2,
-      "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -2911,16 +2911,6 @@
       "context_length": 1048576,
       "tier": "free",
       "source": "LiteLLM"
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "provider": "particle-ai",
-      "input_per_1m_usd": 0.0,
-      "output_per_1m_usd": 0.0,
-      "context_length": 1048576,
-      "tier": "free",
-      "source": "OpenRouter"
     },
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -4563,16 +4553,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "z-ai/glm-5.3-flash",
-      "name": "Z.ai: GLM 5.3 Flash",
-      "provider": "z-ai",
-      "input_per_1m_usd": 0.0356,
-      "output_per_1m_usd": 0.0815,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "~z-ai/glm-flash-latest",
       "name": "Z.ai: GLM Flash Latest",
       "provider": "~z-ai",
@@ -5321,16 +5301,6 @@
       "context_length": 32768,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "~deepseek/deepseek-v4-flash-latest",
-      "name": "DeepSeek: DeepSeek V4 Flash Latest",
-      "provider": "~deepseek",
-      "input_per_1m_usd": 0.04532,
-      "output_per_1m_usd": 0.13596,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "clf_ai_gateway/glm-4.7-flash",
@@ -6233,6 +6203,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "nvidia/nemotron-3.5-lightning",
+      "name": "NVIDIA: Nemotron 3.5 Lightning",
+      "provider": "nvidia",
+      "input_per_1m_usd": 0.05,
+      "output_per_1m_usd": 0.16,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "prism-ml/ternary-bonsai-2-9b",
       "name": "PrismML: Ternary Bonsai 2 9B",
       "provider": "prism-ml",
@@ -7001,16 +6981,6 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "nvidia/nemotron-3.5-lightning",
-      "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "provider": "nvidia",
-      "input_per_1m_usd": 0.07,
-      "output_per_1m_usd": 0.2,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "openrouter/deepseek/deepseek-v4-flash",
@@ -8071,6 +8041,16 @@
       "context_length": 300000,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "~deepseek/deepseek-v4-flash-latest",
+      "name": "DeepSeek: DeepSeek V4 Flash Latest",
+      "provider": "~deepseek",
+      "input_per_1m_usd": 0.0456,
+      "output_per_1m_usd": 0.27,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "empiriolabs/qwen3-5-flash:variant1",
@@ -9413,16 +9393,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "provider": "minimax",
-      "input_per_1m_usd": 0.075,
-      "output_per_1m_usd": 0.3,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "oci/google.gemini-2.5-flash-lite",
       "name": "oci/google.gemini-2.5-flash-lite",
       "provider": "oci",
@@ -10563,6 +10533,26 @@
       "source": "LiteLLM"
     },
     {
+      "id": "mistral/voxtral-small-2507",
+      "name": "mistral/voxtral-small-2507",
+      "provider": "mistral",
+      "input_per_1m_usd": 0.1,
+      "output_per_1m_usd": 0.3,
+      "context_length": 32768,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "mistral/voxtral-small-latest",
+      "name": "mistral/voxtral-small-latest",
+      "provider": "mistral",
+      "input_per_1m_usd": 0.1,
+      "output_per_1m_usd": 0.3,
+      "context_length": 32768,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "nebius/Qwen/Qwen3-30B-A3B",
       "name": "nebius/Qwen/Qwen3-30B-A3B",
       "provider": "nebius",
@@ -11161,16 +11151,6 @@
       "context_length": 32768,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "tencent/hy3",
-      "name": "Tencent: Hy3",
-      "provider": "tencent",
-      "input_per_1m_usd": 0.0825,
-      "output_per_1m_usd": 0.33,
-      "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "bedrock_mantle/eu-west-2/openai.gpt-oss-safeguard-20b",
@@ -12923,26 +12903,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "mistral/voxtral-small-2507",
-      "name": "mistral/voxtral-small-2507",
-      "provider": "mistral",
-      "input_per_1m_usd": 0.1,
-      "output_per_1m_usd": 0.4,
-      "context_length": 32768,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "mistral/voxtral-small-latest",
-      "name": "mistral/voxtral-small-latest",
-      "provider": "mistral",
-      "input_per_1m_usd": 0.1,
-      "output_per_1m_usd": 0.4,
-      "context_length": 32768,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
       "id": "mistral/mistral-tiny",
       "name": "mistral/mistral-tiny",
       "provider": "mistral",
@@ -13933,6 +13893,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "global.openai.gpt-daybreak-blue-6-luna",
+      "name": "global.openai.gpt-daybreak-blue-6-luna",
+      "provider": "bedrock_converse",
+      "input_per_1m_usd": 0.1,
+      "output_per_1m_usd": 0.5,
+      "context_length": 922000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "gpt-6-luna",
       "name": "gpt-6-luna",
       "provider": "openai",
@@ -14673,6 +14643,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "fireworks_ai/accounts/fireworks/models/inkling-2-mini",
+      "name": "fireworks_ai/accounts/fireworks/models/inkling-2-mini",
+      "provider": "fireworks_ai",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.5,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "fireworks_ai/accounts/fireworks/models/ultramarine-1-flash-us",
       "name": "fireworks_ai/accounts/fireworks/models/ultramarine-1-flash-us",
       "provider": "fireworks_ai",
@@ -14753,6 +14733,16 @@
       "source": "OpenRouter"
     },
     {
+      "id": "z-ai/glm-5.3-flash",
+      "name": "Z.ai: GLM 5.3 Flash",
+      "provider": "z-ai",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.5,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "zai/glm-5.3-flash",
       "name": "zai/glm-5.3-flash",
       "provider": "zai",
@@ -14779,16 +14769,6 @@
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.5,
       "context_length": 1048550,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "fireworks_ai/accounts/fireworks/models/inkling-2-mini",
-      "name": "fireworks_ai/accounts/fireworks/models/inkling-2-mini",
-      "provider": "fireworks_ai",
-      "input_per_1m_usd": 0.15,
-      "output_per_1m_usd": 0.5,
-      "context_length": 1040000,
       "tier": "paid",
       "source": "LiteLLM"
     },
@@ -15011,6 +14991,26 @@
       "context_length": 922000,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "us.openai.gpt-daybreak-blue-6-luna",
+      "name": "us.openai.gpt-daybreak-blue-6-luna",
+      "provider": "bedrock_converse",
+      "input_per_1m_usd": 0.11,
+      "output_per_1m_usd": 0.55,
+      "context_length": 922000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "tencent/hy3",
+      "name": "Tencent: Hy3",
+      "provider": "tencent",
+      "input_per_1m_usd": 0.132,
+      "output_per_1m_usd": 0.528,
+      "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "novita/deepseek/deepseek-v3.2",
@@ -15691,6 +15691,16 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "provider": "minimax",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "nebius/MiniMaxAI/MiniMax-M3.1-Flash",
@@ -21463,26 +21473,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash",
-      "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash",
-      "provider": "together_ai",
-      "input_per_1m_usd": 0.3,
-      "output_per_1m_usd": 1.2,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "provider": "together_ai",
-      "input_per_1m_usd": 0.3,
-      "output_per_1m_usd": 1.2,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
       "id": "vertex_ai/deepseek-ai/deepseek-v4.1-flash-maas",
       "name": "vertex_ai/deepseek-ai/deepseek-v4.1-flash-maas",
       "provider": "vertex_ai-deepseek_models",
@@ -21716,6 +21706,26 @@
       "id": "tencent/minimax-m3",
       "name": "tencent/minimax-m3",
       "provider": "tencent",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "context_length": 1000000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash",
+      "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash",
+      "provider": "together_ai",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "context_length": 1000000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "provider": "together_ai",
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 1.2,
       "context_length": 1000000,
@@ -28883,16 +28893,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
-      "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
-      "provider": "together_ai",
-      "input_per_1m_usd": 0.6,
-      "output_per_1m_usd": 2.4,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
       "id": "wally/deepseek-v4.1-flash-fast",
       "name": "wally/deepseek-v4.1-flash-fast",
       "provider": "wally",
@@ -28906,6 +28906,16 @@
       "id": "streamlake/minimax-m3",
       "name": "streamlake/minimax-m3",
       "provider": "streamlake",
+      "input_per_1m_usd": 0.6,
+      "output_per_1m_usd": 2.4,
+      "context_length": 1000000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+      "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+      "provider": "together_ai",
       "input_per_1m_usd": 0.6,
       "output_per_1m_usd": 2.4,
       "context_length": 1000000,
@@ -29151,16 +29161,6 @@
       "context_length": 0,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "tencent/hy4-preview",
-      "name": "Tencent: Hy4 preview",
-      "provider": "tencent",
-      "input_per_1m_usd": 0.7506,
-      "output_per_1m_usd": 2.2509,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "dashscope/qwen3-vl-32b-thinking",
@@ -29841,6 +29841,16 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "tencent/hy4-preview",
+      "name": "Tencent: Hy4 preview",
+      "provider": "tencent",
+      "input_per_1m_usd": 0.834,
+      "output_per_1m_usd": 2.501,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "together_ai/tencent/Hy4",
@@ -31823,6 +31833,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
+      "provider": "amazon",
+      "input_per_1m_usd": 1.0,
+      "output_per_1m_usd": 3.0,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "deepinfra/XiaomiMiMo/MiMo-V2.5-Pro",
       "name": "deepinfra/XiaomiMiMo/MiMo-V2.5-Pro",
       "provider": "deepinfra",
@@ -31841,16 +31861,6 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "amazon/ergo-1.0",
-      "name": "Amazon Ergo",
-      "provider": "amazon",
-      "input_per_1m_usd": 1.0,
-      "output_per_1m_usd": 3.0,
-      "context_length": 1048568,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "ft:gpt-4.1-mini-2025-04-14",
@@ -33005,16 +33015,6 @@
     {
       "id": "gemini-flash-latest",
       "name": "gemini-flash-latest",
-      "provider": "gemini",
-      "input_per_1m_usd": 0.75,
-      "output_per_1m_usd": 3.75,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "gemini/gemini-2.5-pro",
-      "name": "gemini/gemini-2.5-pro",
       "provider": "gemini",
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 3.75,
@@ -35415,6 +35415,16 @@
     {
       "id": "mistral/glm-5-2",
       "name": "mistral/glm-5-2",
+      "provider": "mistral",
+      "input_per_1m_usd": 1.4,
+      "output_per_1m_usd": 4.4,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "mistral/glm-5-latest",
+      "name": "mistral/glm-5-latest",
       "provider": "mistral",
       "input_per_1m_usd": 1.4,
       "output_per_1m_usd": 4.4,
@@ -38113,6 +38123,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "perplexity_orchestrator/google/gemini-4-hydrogen",
+      "name": "perplexity_orchestrator/google/gemini-4-hydrogen",
+      "provider": "perplexity_orchestrator",
+      "input_per_1m_usd": 1.5,
+      "output_per_1m_usd": 7.5,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "vertex_ai/gemini-3.8-flash-cyber",
       "name": "vertex_ai/gemini-3.8-flash-cyber",
       "provider": "vertex_ai",
@@ -39223,6 +39243,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "gemini/gemini-2.5-pro",
+      "name": "gemini/gemini-2.5-pro",
+      "provider": "gemini",
+      "input_per_1m_usd": 1.25,
+      "output_per_1m_usd": 10.0,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "oci/google.gemini-2.5-pro",
       "name": "oci/google.gemini-2.5-pro",
       "provider": "oci",
@@ -40045,6 +40075,16 @@
     {
       "id": "global.openai.gpt-6.2-sol",
       "name": "global.openai.gpt-6.2-sol",
+      "provider": "bedrock_converse",
+      "input_per_1m_usd": 2.0,
+      "output_per_1m_usd": 10.0,
+      "context_length": 922000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "global.openai.gpt-daybreak-blue-6-sol",
+      "name": "global.openai.gpt-daybreak-blue-6-sol",
       "provider": "bedrock_converse",
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
@@ -41013,6 +41053,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "us.openai.gpt-daybreak-blue-6-sol",
+      "name": "us.openai.gpt-daybreak-blue-6-sol",
+      "provider": "bedrock_converse",
+      "input_per_1m_usd": 2.2,
+      "output_per_1m_usd": 11.0,
+      "context_length": 922000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "moonshotai/kimi-k3:batch",
       "name": "MoonshotAI: Kimi K3 (batch)",
       "provider": "moonshotai",
@@ -41549,36 +41599,6 @@
       "input_per_1m_usd": 2.4,
       "output_per_1m_usd": 12.0,
       "context_length": 922000,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "databricks/databricks-gemini-4-argon",
-      "name": "databricks/databricks-gemini-4-argon",
-      "provider": "databricks",
-      "input_per_1m_usd": 2.49998,
-      "output_per_1m_usd": 12.49997,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "databricks/databricks-gemini-4-carbon",
-      "name": "databricks/databricks-gemini-4-carbon",
-      "provider": "databricks",
-      "input_per_1m_usd": 2.49998,
-      "output_per_1m_usd": 12.49997,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "databricks/system.ai.gemini-4-carbon",
-      "name": "databricks/system.ai.gemini-4-carbon",
-      "provider": "databricks",
-      "input_per_1m_usd": 2.49998,
-      "output_per_1m_usd": 12.49997,
-      "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
     },
@@ -42333,16 +42353,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "databricks/system.ai.gemini-4-neon",
-      "name": "databricks/system.ai.gemini-4-neon",
-      "provider": "databricks",
-      "input_per_1m_usd": 3.0,
-      "output_per_1m_usd": 15.0,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
       "id": "empiriolabs/kimi-k3",
       "name": "empiriolabs/kimi-k3",
       "provider": "empiriolabs",
@@ -42446,6 +42456,16 @@
       "id": "opencode_go/kimi-k3",
       "name": "opencode_go/kimi-k3",
       "provider": "opencode_go",
+      "input_per_1m_usd": 3.0,
+      "output_per_1m_usd": 15.0,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "perplexity_orchestrator/google/gemini-4-neon",
+      "name": "perplexity_orchestrator/google/gemini-4-neon",
+      "provider": "perplexity_orchestrator",
       "input_per_1m_usd": 3.0,
       "output_per_1m_usd": 15.0,
       "context_length": 1048576,
@@ -43873,6 +43893,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "databricks/system.ai.gemini-4-neon",
+      "name": "databricks/system.ai.gemini-4-neon",
+      "provider": "databricks",
+      "input_per_1m_usd": 3.74997,
+      "output_per_1m_usd": 18.74999,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "replicate/anthropic/claude-3.5-sonnet",
       "name": "replicate/anthropic/claude-3.5-sonnet",
       "provider": "replicate",
@@ -43939,16 +43969,6 @@
       "input_per_1m_usd": 4.00001,
       "output_per_1m_usd": 19.99998,
       "context_length": 1000000,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "databricks/databricks-gpt-5-6-sol",
-      "name": "databricks/databricks-gpt-5-6-sol",
-      "provider": "databricks",
-      "input_per_1m_usd": 4.00001,
-      "output_per_1m_usd": 19.99998,
-      "context_length": 922000,
       "tier": "paid",
       "source": "LiteLLM"
     },
@@ -45323,6 +45343,36 @@
       "source": "LiteLLM"
     },
     {
+      "id": "databricks/databricks-gemini-4-argon",
+      "name": "databricks/databricks-gemini-4-argon",
+      "provider": "databricks",
+      "input_per_1m_usd": 5.00003,
+      "output_per_1m_usd": 25.00001,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "databricks/databricks-gemini-4-carbon",
+      "name": "databricks/databricks-gemini-4-carbon",
+      "provider": "databricks",
+      "input_per_1m_usd": 5.00003,
+      "output_per_1m_usd": 25.00001,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "databricks/system.ai.gemini-4-carbon",
+      "name": "databricks/system.ai.gemini-4-carbon",
+      "provider": "databricks",
+      "input_per_1m_usd": 5.00003,
+      "output_per_1m_usd": 25.00001,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "databricks/databricks-claude-opus-4-6",
       "name": "databricks/databricks-claude-opus-4-6",
       "provider": "databricks",
@@ -45978,6 +46028,16 @@
       "provider": "azure_ai",
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 30.0,
+      "context_length": 922000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "databricks/databricks-gpt-5-6-sol",
+      "name": "databricks/databricks-gpt-5-6-sol",
+      "provider": "databricks",
+      "input_per_1m_usd": 5.00003,
+      "output_per_1m_usd": 29.99997,
       "context_length": 922000,
       "tier": "paid",
       "source": "LiteLLM"
@@ -47933,11 +47993,31 @@
       "source": "LiteLLM"
     },
     {
+      "id": "global.openai.gpt-6-cyber",
+      "name": "global.openai.gpt-6-cyber",
+      "provider": "bedrock_converse",
+      "input_per_1m_usd": 20.0,
+      "output_per_1m_usd": 100.0,
+      "context_length": 922000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "gpt-6-cyber",
       "name": "gpt-6-cyber",
       "provider": "openai",
       "input_per_1m_usd": 20.0,
       "output_per_1m_usd": 100.0,
+      "context_length": 922000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "us.openai.gpt-6-cyber",
+      "name": "us.openai.gpt-6-cyber",
+      "provider": "bedrock_converse",
+      "input_per_1m_usd": 22.0,
+      "output_per_1m_usd": 110.0,
       "context_length": 922000,
       "tier": "paid",
       "source": "LiteLLM"
