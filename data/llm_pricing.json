@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T01:50:01Z",
-  "total_tracked": 4815,
+  "updated_at": "2026-12-03T08:02:35Z",
+  "total_tracked": 4814,
   "models": [
     {
       "id": "google/lyria-3-clip-preview",
@@ -176,8 +176,8 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "provider": "qwen",
-      "input_per_1m_usd": 0.085,
-      "output_per_1m_usd": 0.125,
+      "input_per_1m_usd": 0.084,
+      "output_per_1m_usd": 0.123,
       "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
@@ -273,6 +273,16 @@
       "source": "OpenRouter"
     },
     {
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.0456,
+      "output_per_1m_usd": 0.27,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "qwen/qwen3.5-flash-02-23",
       "name": "Qwen: Qwen3.5-Flash",
       "provider": "qwen",
@@ -283,32 +293,12 @@
       "source": "OpenRouter"
     },
     {
-      "id": "google/gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B ",
-      "provider": "google",
-      "input_per_1m_usd": 0.0765,
-      "output_per_1m_usd": 0.255,
-      "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
       "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "provider": "qwen",
       "input_per_1m_usd": 0.07,
       "output_per_1m_usd": 0.28,
       "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.13,
-      "output_per_1m_usd": 0.23,
-      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -369,6 +359,16 @@
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.33,
       "context_length": 131072,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B ",
+      "provider": "google",
+      "input_per_1m_usd": 0.09,
+      "output_per_1m_usd": 0.3,
+      "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -723,6 +723,16 @@
       "source": "OpenRouter"
     },
     {
+      "id": "qwen/qwen3.6-35b-a3b",
+      "name": "Qwen: Qwen3.6 35B A3B",
+      "provider": "qwen",
+      "input_per_1m_usd": 0.107,
+      "output_per_1m_usd": 0.804,
+      "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "qwen/qwen3-coder-next",
       "name": "Qwen: Qwen3 Coder Next",
       "provider": "qwen",
@@ -738,16 +748,6 @@
       "provider": "qwen",
       "input_per_1m_usd": 0.14,
       "output_per_1m_usd": 0.8,
-      "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "qwen/qwen3.6-35b-a3b",
-      "name": "Qwen: Qwen3.6 35B A3B",
-      "provider": "qwen",
-      "input_per_1m_usd": 0.117,
-      "output_per_1m_usd": 0.875,
       "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
@@ -1503,22 +1503,22 @@
       "source": "OpenRouter"
     },
     {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.275,
-      "output_per_1m_usd": 4.3,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "qwen/qwen3.8-max-0902:batch",
       "name": "Qwen: Qwen3.8 Max (0902) (batch)",
       "provider": "qwen",
       "input_per_1m_usd": 1.15,
       "output_per_1m_usd": 3.45,
       "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.2475,
+      "output_per_1m_usd": 4.4,
+      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -2883,6 +2883,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "provider": "particle-ai",
+      "input_per_1m_usd": 0.0,
+      "output_per_1m_usd": 0.0,
+      "context_length": 1048576,
+      "tier": "free",
+      "source": "OpenRouter"
+    },
+    {
       "id": "baidu/ernie-5.5-flash-preview:free",
       "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
       "provider": "baidu",
@@ -3954,7 +3964,7 @@
     },
     {
       "id": "upstage/solar-mini-4-5",
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "provider": "upstage",
       "input_per_1m_usd": 0.01,
       "output_per_1m_usd": 0.04,
@@ -6741,16 +6751,6 @@
       "context_length": 1000000,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "upstage/solar-mini4",
-      "name": "Upstage: Solar Mini 4",
-      "provider": "upstage",
-      "input_per_1m_usd": 0.05,
-      "output_per_1m_usd": 0.2,
-      "context_length": 524288,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "deepinfra/Qwen/Qwen3.5-9B",
@@ -30919,16 +30919,6 @@
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 2.7,
       "context_length": 1000000,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "stepfun/step-5-preview",
-      "name": "StepFun: Step 5 Preview",
-      "provider": "stepfun",
-      "input_per_1m_usd": 1.0,
-      "output_per_1m_usd": 2.7,
-      "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
     },
