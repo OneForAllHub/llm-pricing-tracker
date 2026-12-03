@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T08:02:35Z",
+  "updated_at": "2026-12-03T13:48:59Z",
   "total_tracked": 4814,
   "models": [
     {
@@ -176,8 +176,8 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "provider": "qwen",
-      "input_per_1m_usd": 0.084,
-      "output_per_1m_usd": 0.123,
+      "input_per_1m_usd": 0.083,
+      "output_per_1m_usd": 0.122,
       "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
@@ -276,7 +276,7 @@
       "id": "deepseek/deepseek-v4-flash-0731",
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
       "provider": "deepseek",
-      "input_per_1m_usd": 0.0456,
+      "input_per_1m_usd": 0.045,
       "output_per_1m_usd": 0.27,
       "context_length": 1048576,
       "tier": "paid",
@@ -486,7 +486,7 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "provider": "deepseek",
-      "input_per_1m_usd": 0.051,
+      "input_per_1m_usd": 0.0505,
       "output_per_1m_usd": 0.48,
       "context_length": 1048576,
       "tier": "paid",
@@ -723,16 +723,6 @@
       "source": "OpenRouter"
     },
     {
-      "id": "qwen/qwen3.6-35b-a3b",
-      "name": "Qwen: Qwen3.6 35B A3B",
-      "provider": "qwen",
-      "input_per_1m_usd": 0.107,
-      "output_per_1m_usd": 0.804,
-      "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "qwen/qwen3-coder-next",
       "name": "Qwen: Qwen3 Coder Next",
       "provider": "qwen",
@@ -748,6 +738,16 @@
       "provider": "qwen",
       "input_per_1m_usd": 0.14,
       "output_per_1m_usd": 0.8,
+      "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "qwen/qwen3.6-35b-a3b",
+      "name": "Qwen: Qwen3.6 35B A3B",
+      "provider": "qwen",
+      "input_per_1m_usd": 0.116,
+      "output_per_1m_usd": 0.867,
       "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
@@ -1246,8 +1246,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "provider": "deepseek",
-      "input_per_1m_usd": 0.888188,
-      "output_per_1m_usd": 1.5082,
+      "input_per_1m_usd": 0.85697,
+      "output_per_1m_usd": 1.5228,
       "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
@@ -1503,22 +1503,22 @@
       "source": "OpenRouter"
     },
     {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.1853,
+      "output_per_1m_usd": 4.4,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "qwen/qwen3.8-max-0902:batch",
       "name": "Qwen: Qwen3.8 Max (0902) (batch)",
       "provider": "qwen",
       "input_per_1m_usd": 1.15,
       "output_per_1m_usd": 3.45,
       "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.2475,
-      "output_per_1m_usd": 4.4,
-      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -5183,6 +5183,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "~deepseek/deepseek-v4-flash-latest",
+      "name": "DeepSeek: DeepSeek V4 Flash Latest",
+      "provider": "~deepseek",
+      "input_per_1m_usd": 0.04488,
+      "output_per_1m_usd": 0.13464,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "aihubmix/agnes-2.5-flash",
       "name": "aihubmix/agnes-2.5-flash",
       "provider": "aihubmix",
@@ -8021,16 +8031,6 @@
       "context_length": 300000,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "~deepseek/deepseek-v4-flash-latest",
-      "name": "DeepSeek: DeepSeek V4 Flash Latest",
-      "provider": "~deepseek",
-      "input_per_1m_usd": 0.0456,
-      "output_per_1m_usd": 0.27,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "empiriolabs/qwen3-5-flash:variant1",
@@ -19913,16 +19913,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "reflection/beam-1.0-501b-a23b",
-      "name": "Reflection: Beam 1.0 501B A23B",
-      "provider": "reflection",
-      "input_per_1m_usd": 0.25,
-      "output_per_1m_usd": 1.0,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "azure_ai/Llama-4-Maverick-17B-128E-Instruct-FP8",
       "name": "azure_ai/Llama-4-Maverick-17B-128E-Instruct-FP8",
       "provider": "azure_ai",
@@ -20101,6 +20091,16 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "reflection/beam-1.0-501b-a23b",
+      "name": "Reflection: Beam 1.0 501B A23B",
+      "provider": "reflection",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.0,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "together_ai/thinkingmachines/Inkling-2-Small",
@@ -28623,6 +28623,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "~z-ai/glm-latest",
+      "name": "Z.ai: GLM Latest",
+      "provider": "~z-ai",
+      "input_per_1m_usd": 0.7,
+      "output_per_1m_usd": 2.2,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "bedrock/ap-southeast-2/global.amazon.nova-2-lite-v1:0",
       "name": "bedrock/ap-southeast-2/global.amazon.nova-2-lite-v1:0",
       "provider": "bedrock_converse",
@@ -33213,6 +33223,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "~deepseek/deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "provider": "~deepseek",
+      "input_per_1m_usd": 0.1853,
+      "output_per_1m_usd": 4.4,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "oci/xai.grok-3-mini-fast",
       "name": "oci/xai.grok-3-mini-fast",
       "provider": "oci",
@@ -33281,16 +33301,6 @@
       "context_length": 200000,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "~deepseek/deepseek-pro-latest",
-      "name": "DeepSeek: DeepSeek Pro Latest",
-      "provider": "~deepseek",
-      "input_per_1m_usd": 0.2475,
-      "output_per_1m_usd": 4.4,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "bedrock/ap-south-1/amazon.nova-pro-v1:0",
@@ -34311,16 +34321,6 @@
       "context_length": 256000,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "~z-ai/glm-latest",
-      "name": "Z.ai: GLM Latest",
-      "provider": "~z-ai",
-      "input_per_1m_usd": 1.2,
-      "output_per_1m_usd": 4.0,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "novita/zai-org/glm-5v-turbo",
@@ -44313,16 +44313,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "global.openai.gpt-5.6-sol",
-      "name": "global.openai.gpt-5.6-sol",
-      "provider": "bedrock_converse",
-      "input_per_1m_usd": 4.0,
-      "output_per_1m_usd": 20.0,
-      "context_length": 922000,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
       "id": "global.openai.gpt-daybreak-blue-5.6-sol",
       "name": "global.openai.gpt-daybreak-blue-5.6-sol",
       "provider": "bedrock_converse",
@@ -44526,16 +44516,6 @@
       "id": "azure/us/gpt-5.6-sol",
       "name": "azure/us/gpt-5.6-sol",
       "provider": "azure",
-      "input_per_1m_usd": 4.4,
-      "output_per_1m_usd": 22.0,
-      "context_length": 922000,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "us.openai.gpt-5.6-sol",
-      "name": "us.openai.gpt-5.6-sol",
-      "provider": "bedrock_converse",
       "input_per_1m_usd": 4.4,
       "output_per_1m_usd": 22.0,
       "context_length": 922000,
@@ -46113,6 +46093,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "global.openai.gpt-5.6-sol",
+      "name": "global.openai.gpt-5.6-sol",
+      "provider": "bedrock_converse",
+      "input_per_1m_usd": 5.0,
+      "output_per_1m_usd": 30.0,
+      "context_length": 922000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "gpt-5.6",
       "name": "gpt-5.6",
       "provider": "openai",
@@ -46345,6 +46335,16 @@
     {
       "id": "us.openai.gpt-5.5",
       "name": "us.openai.gpt-5.5",
+      "provider": "bedrock_converse",
+      "input_per_1m_usd": 5.5,
+      "output_per_1m_usd": 33.0,
+      "context_length": 922000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "us.openai.gpt-5.6-sol",
+      "name": "us.openai.gpt-5.6-sol",
       "provider": "bedrock_converse",
       "input_per_1m_usd": 5.5,
       "output_per_1m_usd": 33.0,
