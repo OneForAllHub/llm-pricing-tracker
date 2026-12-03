@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T19:43:00Z",
-  "total_tracked": 4806,
+  "updated_at": "2026-12-03T01:50:01Z",
+  "total_tracked": 4815,
   "models": [
     {
       "id": "google/lyria-3-clip-preview",
@@ -176,8 +176,8 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "provider": "qwen",
-      "input_per_1m_usd": 0.082,
-      "output_per_1m_usd": 0.12,
+      "input_per_1m_usd": 0.085,
+      "output_per_1m_usd": 0.125,
       "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
@@ -213,22 +213,22 @@
       "source": "OpenRouter"
     },
     {
+      "id": "deepseek/deepseek-v4-flash",
+      "name": "DeepSeek: DeepSeek V4 Flash 0423",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.09,
+      "output_per_1m_usd": 0.18,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "mistralai/mistral-small-3.2-24b-instruct",
       "name": "Mistral: Mistral Small 3.2 24B",
       "provider": "mistralai",
       "input_per_1m_usd": 0.075,
       "output_per_1m_usd": 0.2,
       "context_length": 256000,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "deepseek/deepseek-v4-flash",
-      "name": "DeepSeek: DeepSeek V4 Flash 0423",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.12,
-      "output_per_1m_usd": 0.17,
-      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -273,16 +273,6 @@
       "source": "OpenRouter"
     },
     {
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.0456,
-      "output_per_1m_usd": 0.27,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "qwen/qwen3.5-flash-02-23",
       "name": "Qwen: Qwen3.5-Flash",
       "provider": "qwen",
@@ -309,6 +299,16 @@
       "input_per_1m_usd": 0.07,
       "output_per_1m_usd": 0.28,
       "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.13,
+      "output_per_1m_usd": 0.23,
+      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -1003,6 +1003,16 @@
       "source": "OpenRouter"
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "deepseek/deepseek-flash",
       "name": "deepseek/deepseek-flash",
       "provider": "deepseek",
@@ -1153,16 +1163,6 @@
       "source": "OpenRouter"
     },
     {
-      "id": "deepseek/deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.70318,
-      "output_per_1m_usd": 1.5393,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "google/gemini-3.6-flash:batch",
       "name": "Google: Gemini 3.6 Flash (batch)",
       "provider": "google",
@@ -1213,6 +1213,16 @@
       "source": "OpenRouter"
     },
     {
+      "id": "qwen/qwen3.6-27b",
+      "name": "Qwen: Qwen3.6 27B",
+      "provider": "qwen",
+      "input_per_1m_usd": 0.25,
+      "output_per_1m_usd": 2.0,
+      "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "qwen/qwen3.6-plus",
       "name": "Qwen: Qwen3.6 Plus",
       "provider": "qwen",
@@ -1229,6 +1239,16 @@
       "input_per_1m_usd": 0.26,
       "output_per_1m_usd": 2.08,
       "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.888188,
+      "output_per_1m_usd": 1.5082,
+      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -1399,16 +1419,6 @@
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 3.0,
       "context_length": 65536,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "qwen/qwen3.6-27b",
-      "name": "Qwen: Qwen3.6 27B",
-      "provider": "qwen",
-      "input_per_1m_usd": 0.32,
-      "output_per_1m_usd": 3.2,
-      "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -3013,8 +3023,8 @@
       "source": "LiteLLM"
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
+      "id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
       "provider": "recursive",
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
@@ -3031,6 +3041,16 @@
       "context_length": 262144,
       "tier": "free",
       "source": "LiteLLM"
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
+      "provider": "~recursive",
+      "input_per_1m_usd": 0.0,
+      "output_per_1m_usd": 0.0,
+      "context_length": 262144,
+      "tier": "free",
+      "source": "OpenRouter"
     },
     {
       "id": "command-a-reasoning-08-2025",
@@ -5261,16 +5281,6 @@
       "context_length": 32768,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "~deepseek/deepseek-v4-flash-latest",
-      "name": "DeepSeek: DeepSeek V4 Flash Latest",
-      "provider": "~deepseek",
-      "input_per_1m_usd": 0.04532,
-      "output_per_1m_usd": 0.13596,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "clf_ai_gateway/glm-4.7-flash",
@@ -8013,6 +8023,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "~deepseek/deepseek-v4-flash-latest",
+      "name": "DeepSeek: DeepSeek V4 Flash Latest",
+      "provider": "~deepseek",
+      "input_per_1m_usd": 0.0456,
+      "output_per_1m_usd": 0.27,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "empiriolabs/qwen3-5-flash:variant1",
       "name": "empiriolabs/qwen3-5-flash:variant1",
       "provider": "empiriolabs",
@@ -9351,16 +9371,6 @@
       "context_length": 32000,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "provider": "minimax",
-      "input_per_1m_usd": 0.075,
-      "output_per_1m_usd": 0.3,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "oci/google.gemini-2.5-flash-lite",
@@ -11121,16 +11131,6 @@
       "context_length": 32768,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "tencent/hy3",
-      "name": "Tencent: Hy3",
-      "provider": "tencent",
-      "input_per_1m_usd": 0.0825,
-      "output_per_1m_usd": 0.33,
-      "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "bedrock_mantle/eu-west-2/openai.gpt-oss-safeguard-20b",
@@ -13603,6 +13603,26 @@
       "source": "LiteLLM"
     },
     {
+      "id": "z-ai/glm-5.3-flash:tee",
+      "name": "Z.ai: GLM 5.3 Flash (TEE)",
+      "provider": "z-ai",
+      "input_per_1m_usd": 0.08,
+      "output_per_1m_usd": 0.5,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "~z-ai/glm-flash-latest:tee",
+      "name": "Z.ai: GLM Flash Latest (TEE)",
+      "provider": "~z-ai",
+      "input_per_1m_usd": 0.08,
+      "output_per_1m_usd": 0.5,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "bedrock_mantle/eu-west-2/openai.gpt-oss-20b",
       "name": "bedrock_mantle/eu-west-2/openai.gpt-oss-20b",
       "provider": "bedrock_mantle",
@@ -13833,6 +13853,16 @@
       "source": "OpenRouter"
     },
     {
+      "id": "github_copilot/claude-haiku-5.5",
+      "name": "github_copilot/claude-haiku-5.5",
+      "provider": "github_copilot",
+      "input_per_1m_usd": 0.1,
+      "output_per_1m_usd": 0.5,
+      "context_length": 936000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "azure/gpt-6-luna",
       "name": "azure/gpt-6-luna",
       "provider": "azure",
@@ -13929,16 +13959,6 @@
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.5,
       "context_length": 128072,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "github_copilot/claude-haiku-5.5",
-      "name": "github_copilot/claude-haiku-5.5",
-      "provider": "github_copilot",
-      "input_per_1m_usd": 0.1,
-      "output_per_1m_usd": 0.5,
-      "context_length": 128000,
       "tier": "paid",
       "source": "LiteLLM"
     },
@@ -14983,6 +15003,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "tencent/hy3",
+      "name": "Tencent: Hy3",
+      "provider": "tencent",
+      "input_per_1m_usd": 0.132,
+      "output_per_1m_usd": 0.528,
+      "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "novita/deepseek/deepseek-v3.2",
       "name": "novita/deepseek/deepseek-v3.2",
       "provider": "novita",
@@ -15661,6 +15691,16 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "provider": "minimax",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "nebius/MiniMaxAI/MiniMax-M3.1-Flash",
@@ -21471,6 +21511,16 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest:tee",
+      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+      "provider": "~deepseek",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "wally/deepseek-v4.1-flash",
@@ -28903,6 +28953,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "moonshotai/kimi-k2.5",
+      "name": "MoonshotAI: Kimi K2.5",
+      "provider": "moonshotai",
+      "input_per_1m_usd": 0.5,
+      "output_per_1m_usd": 2.5,
+      "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "aihubmix/grok-build-0.1",
       "name": "aihubmix/grok-build-0.1",
       "provider": "aihubmix",
@@ -29111,16 +29171,6 @@
       "context_length": 0,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "tencent/hy4-preview",
-      "name": "Tencent: Hy4 preview",
-      "provider": "tencent",
-      "input_per_1m_usd": 0.7506,
-      "output_per_1m_usd": 2.2509,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "dashscope/qwen3-vl-32b-thinking",
@@ -29791,6 +29841,16 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "tencent/hy4-preview",
+      "name": "Tencent: Hy4 preview",
+      "provider": "tencent",
+      "input_per_1m_usd": 0.834,
+      "output_per_1m_usd": 2.501,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "together_ai/tencent/Hy4",
@@ -30613,16 +30673,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "moonshotai/kimi-k2.5",
-      "name": "MoonshotAI: Kimi K2.5",
-      "provider": "moonshotai",
-      "input_per_1m_usd": 0.6,
-      "output_per_1m_usd": 3.0,
-      "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "novita/moonshotai/kimi-k2.5",
       "name": "novita/moonshotai/kimi-k2.5",
       "provider": "novita",
@@ -30826,6 +30876,16 @@
       "id": "gmi/stepfun-ai/Step-5-Preview",
       "name": "gmi/stepfun-ai/Step-5-Preview",
       "provider": "gmi",
+      "input_per_1m_usd": 1.0,
+      "output_per_1m_usd": 2.7,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "together_ai/stepfun-ai/Step-5",
+      "name": "together_ai/stepfun-ai/Step-5",
+      "provider": "together_ai",
       "input_per_1m_usd": 1.0,
       "output_per_1m_usd": 2.7,
       "context_length": 1048576,
@@ -33073,18 +33133,18 @@
       "source": "LiteLLM"
     },
     {
-      "id": "github_copilot/gemini-3.7-flash",
-      "name": "github_copilot/gemini-3.7-flash",
+      "id": "github_copilot/gemini-3.8-flash",
+      "name": "github_copilot/gemini-3.8-flash",
       "provider": "github_copilot",
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 3.75,
-      "context_length": 200000,
+      "context_length": 983040,
       "tier": "paid",
       "source": "LiteLLM"
     },
     {
-      "id": "github_copilot/gemini-3.8-flash",
-      "name": "github_copilot/gemini-3.8-flash",
+      "id": "github_copilot/gemini-3.7-flash",
+      "name": "github_copilot/gemini-3.7-flash",
       "provider": "github_copilot",
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 3.75,
@@ -33151,16 +33211,6 @@
       "context_length": 202752,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "~deepseek/deepseek-pro-latest",
-      "name": "DeepSeek: DeepSeek Pro Latest",
-      "provider": "~deepseek",
-      "input_per_1m_usd": 0.1532,
-      "output_per_1m_usd": 4.4,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "bedrock/eu-south-1/global.amazon.nova-2-lite-v1:0",
@@ -33241,6 +33291,16 @@
       "context_length": 200000,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "~deepseek/deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "provider": "~deepseek",
+      "input_per_1m_usd": 0.2475,
+      "output_per_1m_usd": 4.4,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "bedrock/ap-south-1/amazon.nova-pro-v1:0",
@@ -35423,6 +35483,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "mistral/zai-glm-5-4",
+      "name": "mistral/zai-glm-5-4",
+      "provider": "mistral",
+      "input_per_1m_usd": 1.4,
+      "output_per_1m_usd": 4.4,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "mistral/zai-glm-latest",
       "name": "mistral/zai-glm-latest",
       "provider": "mistral",
@@ -35445,6 +35515,16 @@
     {
       "id": "nebius/zai-org/GLM-5.3",
       "name": "nebius/zai-org/GLM-5.3",
+      "provider": "nebius",
+      "input_per_1m_usd": 1.4,
+      "output_per_1m_usd": 4.4,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "nebius/zai-org/GLM-5.4",
+      "name": "nebius/zai-org/GLM-5.4",
       "provider": "nebius",
       "input_per_1m_usd": 1.4,
       "output_per_1m_usd": 4.4,
@@ -38033,6 +38113,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "fireworks_ai/accounts/fireworks/routers/kimi-k3-spot",
+      "name": "fireworks_ai/accounts/fireworks/routers/kimi-k3-spot",
+      "provider": "fireworks_ai",
+      "input_per_1m_usd": 1.5,
+      "output_per_1m_usd": 7.5,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "gemini-3.8-flash-cyber",
       "name": "gemini-3.8-flash-cyber",
       "provider": "vertex_ai-language-models",
@@ -39953,6 +40043,26 @@
       "source": "OpenRouter"
     },
     {
+      "id": "github_copilot/claude-sonnet-5",
+      "name": "github_copilot/claude-sonnet-5",
+      "provider": "github_copilot",
+      "input_per_1m_usd": 2.0,
+      "output_per_1m_usd": 10.0,
+      "context_length": 936000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "github_copilot/claude-sonnet-5.5",
+      "name": "github_copilot/claude-sonnet-5.5",
+      "provider": "github_copilot",
+      "input_per_1m_usd": 2.0,
+      "output_per_1m_usd": 10.0,
+      "context_length": 936000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "azure/gpt-6-sol",
       "name": "azure/gpt-6-sol",
       "provider": "azure",
@@ -40149,36 +40259,6 @@
       "input_per_1m_usd": 2.4,
       "output_per_1m_usd": 9.6,
       "context_length": 317319,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "github_copilot/claude-sonnet-5",
-      "name": "github_copilot/claude-sonnet-5",
-      "provider": "github_copilot",
-      "input_per_1m_usd": 2.0,
-      "output_per_1m_usd": 10.0,
-      "context_length": 200000,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "github_copilot/claude-sonnet-5.5",
-      "name": "github_copilot/claude-sonnet-5.5",
-      "provider": "github_copilot",
-      "input_per_1m_usd": 2.0,
-      "output_per_1m_usd": 10.0,
-      "context_length": 200000,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "github_copilot/gemini-4-argon",
-      "name": "github_copilot/gemini-4-argon",
-      "provider": "github_copilot",
-      "input_per_1m_usd": 2.0,
-      "output_per_1m_usd": 10.0,
-      "context_length": 200000,
       "tier": "paid",
       "source": "LiteLLM"
     },
@@ -40739,16 +40819,6 @@
       "input_per_1m_usd": 2.5,
       "output_per_1m_usd": 10.0,
       "context_length": 0,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "fireworks_ai/accounts/fireworks/routers/kimi-k3-spot",
-      "name": "fireworks_ai/accounts/fireworks/routers/kimi-k3-spot",
-      "provider": "fireworks_ai",
-      "input_per_1m_usd": 2.1,
-      "output_per_1m_usd": 10.5,
-      "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
     },
@@ -43323,6 +43393,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "databricks/system.ai.kimi-k3",
+      "name": "databricks/system.ai.kimi-k3",
+      "provider": "databricks",
+      "input_per_1m_usd": 2.99999,
+      "output_per_1m_usd": 15.00002,
+      "context_length": 1000000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "databricks/databricks-claude-sonnet-4",
       "name": "databricks/databricks-claude-sonnet-4",
       "provider": "databricks",
@@ -44123,6 +44203,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "github_copilot/claude-opus-5.5",
+      "name": "github_copilot/claude-opus-5.5",
+      "provider": "github_copilot",
+      "input_per_1m_usd": 4.0,
+      "output_per_1m_usd": 20.0,
+      "context_length": 1000000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "global.anthropic.claude-opus-5-5",
       "name": "global.anthropic.claude-opus-5-5",
       "provider": "bedrock_converse",
@@ -44171,6 +44261,16 @@
       "context_length": 1000000,
       "tier": "paid",
       "source": "OpenRouter"
+    },
+    {
+      "id": "github_copilot/gemini-4-argon",
+      "name": "github_copilot/gemini-4-argon",
+      "provider": "github_copilot",
+      "input_per_1m_usd": 4.0,
+      "output_per_1m_usd": 20.0,
+      "context_length": 983040,
+      "tier": "paid",
+      "source": "LiteLLM"
     },
     {
       "id": "azure/gpt-5.6",
@@ -44259,16 +44359,6 @@
       "input_per_1m_usd": 4.0,
       "output_per_1m_usd": 20.0,
       "context_length": 868928,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "github_copilot/claude-opus-5.5",
-      "name": "github_copilot/claude-opus-5.5",
-      "provider": "github_copilot",
-      "input_per_1m_usd": 4.0,
-      "output_per_1m_usd": 20.0,
-      "context_length": 200000,
       "tier": "paid",
       "source": "LiteLLM"
     },
@@ -45023,6 +45113,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "github_copilot/claude-opus-5",
+      "name": "github_copilot/claude-opus-5",
+      "provider": "github_copilot",
+      "input_per_1m_usd": 5.0,
+      "output_per_1m_usd": 25.0,
+      "context_length": 936000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "gmi/anthropic/claude-opus-4.5",
       "name": "gmi/anthropic/claude-opus-4.5",
       "provider": "gmi",
@@ -45085,16 +45185,6 @@
     {
       "id": "github_copilot/claude-opus-4.8",
       "name": "github_copilot/claude-opus-4.8",
-      "provider": "github_copilot",
-      "input_per_1m_usd": 5.0,
-      "output_per_1m_usd": 25.0,
-      "context_length": 200000,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "github_copilot/claude-opus-5",
-      "name": "github_copilot/claude-opus-5",
       "provider": "github_copilot",
       "input_per_1m_usd": 5.0,
       "output_per_1m_usd": 25.0,
@@ -47163,6 +47253,26 @@
       "source": "LiteLLM"
     },
     {
+      "id": "github_copilot/claude-fable-5",
+      "name": "github_copilot/claude-fable-5",
+      "provider": "github_copilot",
+      "input_per_1m_usd": 10.0,
+      "output_per_1m_usd": 50.0,
+      "context_length": 936000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
+      "id": "github_copilot/claude-fable-5.1",
+      "name": "github_copilot/claude-fable-5.1",
+      "provider": "github_copilot",
+      "input_per_1m_usd": 10.0,
+      "output_per_1m_usd": 50.0,
+      "context_length": 936000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "azure/gpt-6-astra",
       "name": "azure/gpt-6-astra",
       "provider": "azure",
@@ -47239,26 +47349,6 @@
       "input_per_1m_usd": 10.0,
       "output_per_1m_usd": 50.0,
       "context_length": 922000,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "github_copilot/claude-fable-5",
-      "name": "github_copilot/claude-fable-5",
-      "provider": "github_copilot",
-      "input_per_1m_usd": 10.0,
-      "output_per_1m_usd": 50.0,
-      "context_length": 200000,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "github_copilot/claude-fable-5.1",
-      "name": "github_copilot/claude-fable-5.1",
-      "provider": "github_copilot",
-      "input_per_1m_usd": 10.0,
-      "output_per_1m_usd": 50.0,
-      "context_length": 200000,
       "tier": "paid",
       "source": "LiteLLM"
     },
