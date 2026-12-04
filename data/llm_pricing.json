@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T06:55:58Z",
-  "total_tracked": 4832,
+  "updated_at": "2026-12-04T12:59:18Z",
+  "total_tracked": 4833,
   "models": [
     {
       "id": "google/lyria-3-clip-preview",
@@ -573,16 +573,6 @@
       "source": "OpenRouter"
     },
     {
-      "id": "deepseek/deepseek-v3.2",
-      "name": "DeepSeek: DeepSeek V3.2",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.26,
-      "output_per_1m_usd": 0.38,
-      "context_length": 163840,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "deepseek/deepseek-v3.2-exp",
       "name": "DeepSeek: DeepSeek V3.2 Exp",
       "provider": "deepseek",
@@ -789,6 +779,16 @@
       "input_per_1m_usd": 0.26,
       "output_per_1m_usd": 0.78,
       "context_length": 1000000,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "deepseek/deepseek-v3.2",
+      "name": "DeepSeek: DeepSeek V3.2",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.259,
+      "output_per_1m_usd": 0.8,
+      "context_length": 163840,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -1516,7 +1516,7 @@
       "id": "deepseek/deepseek-v4-pro-0813",
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "provider": "deepseek",
-      "input_per_1m_usd": 0.3,
+      "input_per_1m_usd": 0.2787,
       "output_per_1m_usd": 4.4,
       "context_length": 1048576,
       "tier": "paid",
@@ -19983,6 +19983,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "reflection/beam-1.0-501b-a23b",
+      "name": "Reflection: Beam 1.0 501B A23B",
+      "provider": "reflection",
+      "input_per_1m_usd": 0.25,
+      "output_per_1m_usd": 1.0,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "azure_ai/Llama-4-Maverick-17B-128E-Instruct-FP8",
       "name": "azure_ai/Llama-4-Maverick-17B-128E-Instruct-FP8",
       "provider": "azure_ai",
@@ -20161,16 +20171,6 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "reflection/beam-1.0-501b-a23b",
-      "name": "Reflection: Beam 1.0 501B A23B",
-      "provider": "reflection",
-      "input_per_1m_usd": 0.3,
-      "output_per_1m_usd": 1.0,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "together_ai/thinkingmachines/Inkling-2-Small",
@@ -30903,6 +30903,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "tngtech/deepseek-r1t2-chimera",
+      "name": "TNG: DeepSeek R1T2 Chimera",
+      "provider": "tngtech",
+      "input_per_1m_usd": 1.0,
+      "output_per_1m_usd": 2.625,
+      "context_length": 131072,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "bedrock/ap-south-1/moonshotai.kimi-k2-thinking",
       "name": "bedrock/ap-south-1/moonshotai.kimi-k2-thinking",
       "provider": "bedrock",
@@ -33403,6 +33413,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "~deepseek/deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "provider": "~deepseek",
+      "input_per_1m_usd": 0.2787,
+      "output_per_1m_usd": 4.4,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "bedrock/ap-south-1/amazon.nova-pro-v1:0",
       "name": "bedrock/ap-south-1/amazon.nova-pro-v1:0",
       "provider": "bedrock_converse",
@@ -33421,16 +33441,6 @@
       "context_length": 300000,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "~deepseek/deepseek-pro-latest",
-      "name": "DeepSeek: DeepSeek Pro Latest",
-      "provider": "~deepseek",
-      "input_per_1m_usd": 0.3,
-      "output_per_1m_usd": 4.4,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "kyma/gemini-3-flash",
