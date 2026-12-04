@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T19:36:20Z",
+  "updated_at": "2026-12-04T01:52:05Z",
   "total_tracked": 4819,
   "models": [
     {
@@ -273,6 +273,16 @@
       "source": "OpenRouter"
     },
     {
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "name": "DeepSeek: DeepSeek V4 Flash 0731",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.0458,
+      "output_per_1m_usd": 0.27,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "qwen/qwen3.5-flash-02-23",
       "name": "Qwen: Qwen3.5-Flash",
       "provider": "qwen",
@@ -299,16 +309,6 @@
       "input_per_1m_usd": 0.07,
       "output_per_1m_usd": 0.28,
       "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "name": "DeepSeek: DeepSeek V4 Flash 0731",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.13,
-      "output_per_1m_usd": 0.23,
-      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -1163,16 +1163,6 @@
       "source": "OpenRouter"
     },
     {
-      "id": "deepseek/deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.70487,
-      "output_per_1m_usd": 1.5298,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "google/gemini-3.6-flash:batch",
       "name": "Google: Gemini 3.6 Flash (batch)",
       "provider": "google",
@@ -1249,6 +1239,16 @@
       "input_per_1m_usd": 0.26,
       "output_per_1m_usd": 2.08,
       "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.89,
+      "output_per_1m_usd": 1.5069,
+      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -1503,22 +1503,22 @@
       "source": "OpenRouter"
     },
     {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "name": "DeepSeek: DeepSeek V4 Pro 0813",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.1188,
-      "output_per_1m_usd": 4.4,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "qwen/qwen3.8-max-0902:batch",
       "name": "Qwen: Qwen3.8 Max (0902) (batch)",
       "provider": "qwen",
       "input_per_1m_usd": 1.15,
       "output_per_1m_usd": 3.45,
       "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "name": "DeepSeek: DeepSeek V4 Pro 0813",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.2961,
+      "output_per_1m_usd": 4.4,
+      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -5183,16 +5183,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "~deepseek/deepseek-v4-flash-latest",
-      "name": "DeepSeek: DeepSeek V4 Flash Latest",
-      "provider": "~deepseek",
-      "input_per_1m_usd": 0.04488,
-      "output_per_1m_usd": 0.13464,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "aihubmix/agnes-2.5-flash",
       "name": "aihubmix/agnes-2.5-flash",
       "provider": "aihubmix",
@@ -6273,16 +6263,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "nvidia/nemotron-3.5-lightning",
-      "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "provider": "nvidia",
-      "input_per_1m_usd": 0.06,
-      "output_per_1m_usd": 0.16,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "provider": "~deepseek",
@@ -6311,6 +6291,16 @@
       "context_length": 262144,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning",
+      "name": "NVIDIA: Nemotron 3.5 Lightning",
+      "provider": "nvidia",
+      "input_per_1m_usd": 0.06,
+      "output_per_1m_usd": 0.16,
+      "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "bedrock/eu-west-1/eu.meta.llama3-2-1b-instruct-v1:0",
@@ -8033,6 +8023,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "~deepseek/deepseek-v4-flash-latest",
+      "name": "DeepSeek: DeepSeek V4 Flash Latest",
+      "provider": "~deepseek",
+      "input_per_1m_usd": 0.0456,
+      "output_per_1m_usd": 0.27,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "empiriolabs/qwen3-5-flash:variant1",
       "name": "empiriolabs/qwen3-5-flash:variant1",
       "provider": "empiriolabs",
@@ -9371,16 +9371,6 @@
       "context_length": 32000,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "provider": "minimax",
-      "input_per_1m_usd": 0.075,
-      "output_per_1m_usd": 0.3,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "oci/google.gemini-2.5-flash-lite",
@@ -11141,16 +11131,6 @@
       "context_length": 32768,
       "tier": "paid",
       "source": "LiteLLM"
-    },
-    {
-      "id": "tencent/hy3",
-      "name": "Tencent: Hy3",
-      "provider": "tencent",
-      "input_per_1m_usd": 0.0825,
-      "output_per_1m_usd": 0.33,
-      "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
     },
     {
       "id": "bedrock_mantle/eu-west-2/openai.gpt-oss-safeguard-20b",
@@ -15023,6 +15003,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "tencent/hy3",
+      "name": "Tencent: Hy3",
+      "provider": "tencent",
+      "input_per_1m_usd": 0.132,
+      "output_per_1m_usd": 0.528,
+      "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "novita/deepseek/deepseek-v3.2",
       "name": "novita/deepseek/deepseek-v3.2",
       "provider": "novita",
@@ -15373,6 +15363,16 @@
       "source": "LiteLLM"
     },
     {
+      "id": "wandb/deepseek-ai/DeepSeek-V4.1-Flash",
+      "name": "wandb/deepseek-ai/DeepSeek-V4.1-Flash",
+      "provider": "wandb",
+      "input_per_1m_usd": 0.13,
+      "output_per_1m_usd": 0.59,
+      "context_length": 1049000,
+      "tier": "paid",
+      "source": "LiteLLM"
+    },
+    {
       "id": "bedrock/us-gov-east-1/anthropic.claude-haiku-5-5",
       "name": "bedrock/us-gov-east-1/anthropic.claude-haiku-5-5",
       "provider": "bedrock",
@@ -15701,6 +15701,16 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "provider": "minimax",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "nebius/MiniMaxAI/MiniMax-M3.1-Flash",
@@ -16499,16 +16509,6 @@
       "input_per_1m_usd": 0.086,
       "output_per_1m_usd": 0.688,
       "context_length": 258048,
-      "tier": "paid",
-      "source": "LiteLLM"
-    },
-    {
-      "id": "wandb/deepseek-ai/DeepSeek-V4.1-Flash",
-      "name": "wandb/deepseek-ai/DeepSeek-V4.1-Flash",
-      "provider": "wandb",
-      "input_per_1m_usd": 0.13,
-      "output_per_1m_usd": 0.65,
-      "context_length": 1049000,
       "tier": "paid",
       "source": "LiteLLM"
     },
@@ -20593,16 +20593,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "meta/muse-glimmer-30b",
-      "name": "Meta: Muse Glimmer 30B",
-      "provider": "meta",
-      "input_per_1m_usd": 0.25,
-      "output_per_1m_usd": 1.1,
-      "context_length": 131072,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "thedrummer/skyfall-36b-v2",
       "name": "TheDrummer: Skyfall 36B V2",
       "provider": "thedrummer",
@@ -22191,6 +22181,16 @@
       "context_length": 131072,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "meta/muse-glimmer-30b",
+      "name": "Meta: Muse Glimmer 30B",
+      "provider": "meta",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "context_length": 131072,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "ft:gpt-4o-mini-2024-07-18",
@@ -29213,16 +29213,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "tencent/hy4-preview",
-      "name": "Tencent: Hy4 preview",
-      "provider": "tencent",
-      "input_per_1m_usd": 0.7506,
-      "output_per_1m_usd": 2.2509,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "dashscope/qwen3-vl-32b-thinking",
       "name": "dashscope/qwen3-vl-32b-thinking",
       "provider": "dashscope",
@@ -29891,6 +29881,16 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "tencent/hy4-preview",
+      "name": "Tencent: Hy4 preview",
+      "provider": "tencent",
+      "input_per_1m_usd": 0.834,
+      "output_per_1m_usd": 2.501,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "together_ai/tencent/Hy4",
@@ -33203,16 +33203,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "~deepseek/deepseek-pro-latest",
-      "name": "DeepSeek: DeepSeek Pro Latest",
-      "provider": "~deepseek",
-      "input_per_1m_usd": 0.1188,
-      "output_per_1m_usd": 4.4,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "bedrock/eu-west-3/amazon.nova-2-lite-v1:0",
       "name": "bedrock/eu-west-3/amazon.nova-2-lite-v1:0",
       "provider": "bedrock_converse",
@@ -33331,6 +33321,16 @@
       "context_length": 200000,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "~deepseek/deepseek-pro-latest",
+      "name": "DeepSeek: DeepSeek Pro Latest",
+      "provider": "~deepseek",
+      "input_per_1m_usd": 0.2961,
+      "output_per_1m_usd": 4.4,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "bedrock/ap-south-1/amazon.nova-pro-v1:0",
