@@ -1,7 +1,7 @@
 # LLM API Pricing & Context Tracker 💰📊
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--04T12%3A59%3A18Z-brightgreen?style=flat-square)
-![Tracked Models](https://img.shields.io/badge/Tracked%20Models-4833-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--04T18%3A50%3A22Z-brightgreen?style=flat-square)
+![Tracked Models](https://img.shields.io/badge/Tracked%20Models-4834-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Daily auto-updated comparison of LLM API token prices (Input / Output USD per 1M tokens) and context windows.**
@@ -50,9 +50,9 @@
 | `mistralai/ministral-14b-2512` | mistralai | $0.20 | $0.20 | 262,144 | OpenRouter |
 | `qwen/qwen3-30b-a3b-instruct-2507` | qwen | $0.10 | $0.30 | 262,144 | OpenRouter |
 | `mistralai/voxtral-small-24b-2507` | mistralai | $0.10 | $0.30 | 32,768 | OpenRouter |
+| `qwen/qwen4-35b-a3b` | qwen | $0.06 | $0.36 | 1,048,576 | OpenRouter |
 | `deepseek/deepseek-coder` | deepseek | $0.14 | $0.28 | 128,000 | LiteLLM |
 | `openai/gpt-5-nano` | openai | $0.05 | $0.40 | 400,000 | OpenRouter |
-| `google/gemini-2.5-flash-lite` | google | $0.10 | $0.40 | 1,048,576 | OpenRouter |
 
 ## Cheapest Paid Models (USD per 1M Tokens)
 
