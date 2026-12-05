@@ -1,7 +1,7 @@
 # LLM API Pricing & Context Tracker 💰📊
 
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--04T18%3A50%3A22Z-brightgreen?style=flat-square)
-![Tracked Models](https://img.shields.io/badge/Tracked%20Models-4834-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--05T00%3A54%3A02Z-brightgreen?style=flat-square)
+![Tracked Models](https://img.shields.io/badge/Tracked%20Models-4835-blue?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 
 **Daily auto-updated comparison of LLM API token prices (Input / Output USD per 1M tokens) and context windows.**
@@ -26,12 +26,12 @@
 | `deepseek/deepseek-v4.1-flash:batch` | deepseek | $0.05 | $0.15 | 1,048,576 | OpenRouter |
 | `google/gemma-3-12b-it` | google | $0.05 | $0.15 | 131,072 | OpenRouter |
 | `mistralai/ministral-3b-2512` | mistralai | $0.10 | $0.10 | 131,072 | OpenRouter |
-| `qwen/qwen3.5-9b` | qwen | $0.09 | $0.12 | 262,144 | OpenRouter |
-| `openai/gpt-oss-120b` | openai | $0.03 | $0.19 | 131,072 | OpenRouter |
+| `qwen/qwen3.5-9b` | qwen | $0.08 | $0.12 | 262,144 | OpenRouter |
 | `deepseek/deepseek-v4.1-flash-1017` | deepseek | $0.02 | $0.20 | 1,048,576 | OpenRouter |
 | `openai/gpt-5-nano:batch` | openai | $0.03 | $0.20 | 400,000 | OpenRouter |
 | `deepseek/deepseek-v4-flash` | deepseek | $0.09 | $0.18 | 1,048,576 | OpenRouter |
 | `mistralai/mistral-small-3.2-24b-instruct` | mistralai | $0.07 | $0.20 | 256,000 | OpenRouter |
+| `google/gemma-4-26b-a4b-it` | google | $0.07 | $0.23 | 262,144 | OpenRouter |
 | `openai/gpt-6-luna-pro:batch` | openai | $0.05 | $0.25 | 1,050,000 | OpenRouter |
 | `openai/gpt-6-luna:batch` | openai | $0.05 | $0.25 | 1,050,000 | OpenRouter |
 | `anthropic/claude-haiku-5.5:batch` | anthropic | $0.05 | $0.25 | 1,000,000 | OpenRouter |
@@ -45,13 +45,13 @@
 | `mistralai/mistral-small-2603:batch` | mistralai | $0.07 | $0.30 | 262,144 | OpenRouter |
 | `openai/gpt-4o-mini:batch` | openai | $0.07 | $0.30 | 128,000 | OpenRouter |
 | `meta-llama/llama-3.2-3b-instruct` | meta-llama | $0.05 | $0.33 | 131,072 | OpenRouter |
-| `google/gemma-4-26b-a4b-it` | google | $0.09 | $0.30 | 262,144 | OpenRouter |
 | `meta-llama/llama-4-scout` | meta-llama | $0.10 | $0.30 | 1,310,720 | OpenRouter |
 | `mistralai/ministral-14b-2512` | mistralai | $0.20 | $0.20 | 262,144 | OpenRouter |
 | `qwen/qwen3-30b-a3b-instruct-2507` | qwen | $0.10 | $0.30 | 262,144 | OpenRouter |
 | `mistralai/voxtral-small-24b-2507` | mistralai | $0.10 | $0.30 | 32,768 | OpenRouter |
 | `qwen/qwen4-35b-a3b` | qwen | $0.06 | $0.36 | 1,048,576 | OpenRouter |
 | `deepseek/deepseek-coder` | deepseek | $0.14 | $0.28 | 128,000 | LiteLLM |
+| `openai/gpt-oss-120b` | openai | $0.09 | $0.36 | 131,072 | OpenRouter |
 | `openai/gpt-5-nano` | openai | $0.05 | $0.40 | 400,000 | OpenRouter |
 
 ## Cheapest Paid Models (USD per 1M Tokens)
