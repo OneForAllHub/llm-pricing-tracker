@@ -72,8 +72,8 @@ deepseek/deepseek-v4-flash-vision-exp,DeepSeek: DeepSeek V4 Flash Vision Exp,dee
 google/gemini-3.1-flash-lite:batch,Google: Gemini 3.1 Flash Lite (batch),google,0.125,0.75,1048576,paid,OpenRouter
 mistralai/mistral-small-3.1-24b-instruct,Mistral: Mistral Small 3.1 24B,mistralai,0.351,0.555,128000,paid,OpenRouter
 qwen/qwen3-coder-next,Qwen: Qwen3 Coder Next,qwen,0.12,0.8,262144,paid,OpenRouter
+qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,qwen,0.109,0.815,262144,paid,OpenRouter
 qwen/qwen3-235b-a22b-2507,Qwen: Qwen3 235B A22B Instruct 2507,qwen,0.14,0.8,262144,paid,OpenRouter
-qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,qwen,0.114,0.856,262144,paid,OpenRouter
 openai/gpt-4.1-mini:batch,OpenAI: GPT-4.1 Mini (batch),openai,0.2,0.8,1047576,paid,OpenRouter
 mistralai/mistral-large-2512:batch,Mistral: Mistral Large 3 2512 (batch),mistralai,0.25,0.75,262144,paid,OpenRouter
 qwen/qwen3-vl-8b-instruct,Qwen: Qwen3 VL 8B Instruct,qwen,0.25,0.75,262144,paid,OpenRouter
@@ -110,7 +110,7 @@ google/gemini-3.1-flash-lite-preview,Google: Gemini 3.1 Flash Lite Preview,googl
 google/gemini-3.1-flash-lite-image,Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image),google,0.25,1.5,65536,paid,OpenRouter
 qwen/qwen2.5-vl-72b-instruct,Qwen: Qwen2.5 VL 72B Instruct,qwen,0.8,1.0,128000,paid,OpenRouter
 qwen/qwen3.5-plus-02-15,Qwen: Qwen3.5 Plus 2026-02-15,qwen,0.26,1.56,1000000,paid,OpenRouter
-deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,deepseek,0.42264,1.5356,1048576,paid,OpenRouter
+deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,deepseek,0.27054,1.5638,1048576,paid,OpenRouter
 openai/gpt-4.1-mini,OpenAI: GPT-4.1 Mini,openai,0.4,1.6,1047576,paid,OpenRouter
 mistralai/mistral-large-2512,Mistral: Mistral Large 3 2512,mistralai,0.5,1.5,262144,paid,OpenRouter
 qwen/qwen3.8-27b,Qwen: Qwen3.8 27B,qwen,0.06,1.96,1024000,paid,OpenRouter

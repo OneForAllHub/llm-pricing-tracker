@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T06:51:17Z",
+  "updated_at": "2026-12-05T12:45:40Z",
   "total_tracked": 4836,
   "models": [
     {
@@ -733,21 +733,21 @@
       "source": "OpenRouter"
     },
     {
-      "id": "qwen/qwen3-235b-a22b-2507",
-      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+      "id": "qwen/qwen3.6-35b-a3b",
+      "name": "Qwen: Qwen3.6 35B A3B",
       "provider": "qwen",
-      "input_per_1m_usd": 0.14,
-      "output_per_1m_usd": 0.8,
+      "input_per_1m_usd": 0.109,
+      "output_per_1m_usd": 0.815,
       "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
     },
     {
-      "id": "qwen/qwen3.6-35b-a3b",
-      "name": "Qwen: Qwen3.6 35B A3B",
+      "id": "qwen/qwen3-235b-a22b-2507",
+      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
       "provider": "qwen",
-      "input_per_1m_usd": 0.114,
-      "output_per_1m_usd": 0.856,
+      "input_per_1m_usd": 0.14,
+      "output_per_1m_usd": 0.8,
       "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
@@ -1116,8 +1116,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "provider": "deepseek",
-      "input_per_1m_usd": 0.42264,
-      "output_per_1m_usd": 1.5356,
+      "input_per_1m_usd": 0.27054,
+      "output_per_1m_usd": 1.5638,
       "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
