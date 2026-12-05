@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T00:54:02Z",
-  "total_tracked": 4835,
+  "updated_at": "2026-12-05T06:51:17Z",
+  "total_tracked": 4836,
   "models": [
     {
       "id": "google/lyria-3-clip-preview",
@@ -176,8 +176,8 @@
       "id": "qwen/qwen3.5-9b",
       "name": "Qwen: Qwen3.5-9B",
       "provider": "qwen",
-      "input_per_1m_usd": 0.083,
-      "output_per_1m_usd": 0.122,
+      "input_per_1m_usd": 0.085,
+      "output_per_1m_usd": 0.125,
       "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
@@ -743,6 +743,16 @@
       "source": "OpenRouter"
     },
     {
+      "id": "qwen/qwen3.6-35b-a3b",
+      "name": "Qwen: Qwen3.6 35B A3B",
+      "provider": "qwen",
+      "input_per_1m_usd": 0.114,
+      "output_per_1m_usd": 0.856,
+      "context_length": 262144,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "openai/gpt-4.1-mini:batch",
       "name": "OpenAI: GPT-4.1 Mini (batch)",
       "provider": "openai",
@@ -768,16 +778,6 @@
       "provider": "qwen",
       "input_per_1m_usd": 0.25,
       "output_per_1m_usd": 0.75,
-      "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "qwen/qwen3.6-35b-a3b",
-      "name": "Qwen: Qwen3.6 35B A3B",
-      "provider": "qwen",
-      "input_per_1m_usd": 0.12,
-      "output_per_1m_usd": 0.9,
       "context_length": 262144,
       "tier": "paid",
       "source": "OpenRouter"
@@ -1113,6 +1113,16 @@
       "source": "OpenRouter"
     },
     {
+      "id": "deepseek/deepseek-v4-pro",
+      "name": "DeepSeek: DeepSeek V4 Pro 0423",
+      "provider": "deepseek",
+      "input_per_1m_usd": 0.42264,
+      "output_per_1m_usd": 1.5356,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
+    },
+    {
       "id": "openai/gpt-4.1-mini",
       "name": "OpenAI: GPT-4.1 Mini",
       "provider": "openai",
@@ -1159,16 +1169,6 @@
       "input_per_1m_usd": 0.21,
       "output_per_1m_usd": 1.9,
       "context_length": 262144,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro",
-      "name": "DeepSeek: DeepSeek V4 Pro 0423",
-      "provider": "deepseek",
-      "input_per_1m_usd": 0.59502,
-      "output_per_1m_usd": 1.5216,
-      "context_length": 1048576,
       "tier": "paid",
       "source": "OpenRouter"
     },
@@ -2936,6 +2936,16 @@
       "id": "particle-ai/particle-1:free",
       "name": "Particle AI: Particle-1 (free)",
       "provider": "particle-ai",
+      "input_per_1m_usd": 0.0,
+      "output_per_1m_usd": 0.0,
+      "context_length": 1048576,
+      "tier": "free",
+      "source": "OpenRouter"
+    },
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "provider": "stealth",
       "input_per_1m_usd": 0.0,
       "output_per_1m_usd": 0.0,
       "context_length": 1048576,
@@ -9423,16 +9433,6 @@
       "source": "LiteLLM"
     },
     {
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "provider": "minimax",
-      "input_per_1m_usd": 0.075,
-      "output_per_1m_usd": 0.3,
-      "context_length": 1048576,
-      "tier": "paid",
-      "source": "OpenRouter"
-    },
-    {
       "id": "oci/google.gemini-2.5-flash-lite",
       "name": "oci/google.gemini-2.5-flash-lite",
       "provider": "oci",
@@ -15781,6 +15781,16 @@
       "context_length": 1048576,
       "tier": "paid",
       "source": "LiteLLM"
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "provider": "minimax",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "context_length": 1048576,
+      "tier": "paid",
+      "source": "OpenRouter"
     },
     {
       "id": "nebius/MiniMaxAI/MiniMax-M3.1-Flash",
